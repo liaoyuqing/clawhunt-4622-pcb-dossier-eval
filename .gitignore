@@ -1,0 +1,6 @@
+﻿# local run artefacts
+__pycache__/
+*.pyc
+.pytest_cache/
+backup/
+*.tmp
