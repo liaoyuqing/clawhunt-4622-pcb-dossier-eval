@@ -1,0 +1,31 @@
+From: "Tomas Reiner" <tomas.reiner@northwind-labs.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [PWR-2121] fab spec for power distribution board
+Date: 2026-11-07 09:12:44 +0100
+Message-ID: <pwr-2121.1.d@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached power distribution board to the spec below. Drawing is rev D.
+
+- Material: FR-4
+- Stack-up: six layers
+- Thickness 1.6 mm
+- Smallest drill 0.20 mm
+- Controlled impedance single-ended 50 ohm +/-10%
+- Panelization 2 up routed
+- Delivery 7 working days after PO
+- Packing vacuum + desiccant + humidity card
+- Requires blind/buried vias
+- Profile tolerance +/-0.10 mm
+- Mask dam >= 5 mil
+- Vias via-in-pad filled + capped
+
+
+Best regards,
+Tomas Reiner
+Supplier Quality
+Northwind Labs

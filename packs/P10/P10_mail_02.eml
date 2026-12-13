@@ -1,0 +1,31 @@
+From: "Priya Raghunathan" <priya.raghunathan@sandpiper-avionics.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: RE: [CHG-2163] corrections after our design review
+Date: 2026-11-13 09:12:44 +0100
+Message-ID: <chg-2163.2.d@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+two things from our design review this morning:
+
+- Material: aluminum 1.0 W/mK
+- Stack-up: two layers
+- Thickness 1.0 mm
+- Outer copper 2 oz
+- Finish: immersion tin
+- Panelization 4 up V-cut
+- Delivery 7 working days after PO
+- Packing vacuum + desiccant + humidity card
+- Requires castellated holes
+- Test requirement fixture test 100%
+- Profile tolerance +/-0.10 mm
+- Vias via-in-pad filled + capped
+
+
+Best regards,
+Priya Raghunathan
+Design Manager
+Sandpiper Avionics

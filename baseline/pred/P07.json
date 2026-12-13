@@ -1,0 +1,127 @@
+{
+ "pack_id": "P07",
+ "items": [
+  {
+   "item": "base_material",
+   "value": "Rogers 4350B",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "layer_count",
+   "value": "4 layers",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "board_thickness",
+   "value": "1.2 mm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "copper_thickness",
+   "value": "2 oz",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "surface_finish",
+   "value": "ENIG (1 u\" Au)",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "mask_color",
+   "value": "green",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "legend_color",
+   "value": "white",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_width",
+   "value": "5 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_spacing",
+   "value": "8 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "min_drill",
+   "value": "0.20 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  },
+  {
+   "item": "impedance",
+   "value": "single-ended 50 ohm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P07_spec.pdf",
+     "loc": "line 13"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

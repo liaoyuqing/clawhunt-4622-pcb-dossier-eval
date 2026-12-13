@@ -1,0 +1,396 @@
+{
+  "pack_id": "P08",
+  "title": "Copperleaf Devices - industrial IO board 试产资料包",
+  "customer": "Copperleaf Devices",
+  "project": "IIO-2149",
+  "rev": "C",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P08_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P08_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P08_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P08_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P08_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P08_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P08_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "D": "panelization"
+  },
+  "items": [
+    {
+      "id": "P08-01",
+      "item": "copper_thickness",
+      "label": "铜厚",
+      "value": "1 oz",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "Copper weight: 1 oz",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 1 行（x=66,y=830）",
+          "quote": "Copper 1 oz finished",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-02",
+      "item": "surface_finish",
+      "label": "表面处理",
+      "value": "ENIG (1 u\" Au)",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Surface finish: ENIG (1 u\" Au)",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 2 行（x=66,y=860）",
+          "quote": "Surface treatment ENIG (1 u\" Au)",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-03",
+      "item": "mask_color",
+      "label": "阻焊颜色",
+      "value": "green",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Solder mask: green",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 3 行（x=66,y=890）",
+          "quote": "Solder mask colour green both sides",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-04",
+      "item": "legend_color",
+      "label": "字符颜色",
+      "value": "black",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Legend: black",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 4 行（x=66,y=920）",
+          "quote": "Legend colour black",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-05",
+      "item": "min_trace_width",
+      "label": "最小线宽",
+      "value": "6 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Min. trace width: 6 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 5 行（x=66,y=950）",
+          "quote": "Trace width 6 mil min",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-06",
+      "item": "min_trace_spacing",
+      "label": "最小线距",
+      "value": "4 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Min. trace spacing: 4 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 6 行（x=66,y=980）",
+          "quote": "Spacing 4 mil min",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-07",
+      "item": "min_drill",
+      "label": "最小孔径",
+      "value": "0.30 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Min. drill: 0.30 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 7 行（x=66,y=1010）",
+          "quote": "Min hole size 0.30 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-08",
+      "item": "impedance",
+      "label": "阻抗控制",
+      "value": "differential 100 ohm +/-10%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Impedance: differential 100 ohm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 8 行（x=66,y=1040）",
+          "quote": "Impedance control differential 100 ohm +/-10%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-09",
+      "item": "panelization",
+      "label": "拼板方式",
+      "value": "unresolved: unresolved vs 2 up V-cut",
+      "status": "needs_review",
+      "difficulty": [
+        "D"
+      ],
+      "note": "两处说法互相矛盾且无先后次序，必须标 needs_review 交人工确认",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Panel: 2 up routed",
+          "role": "secondary"
+        },
+        {
+          "file": "P08_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Panelization 2 up V-cut",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-10",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "15 working days",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Lead time: 15 working days",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 9 行（x=66,y=1070）",
+          "quote": "We need them in 15 working days",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-11",
+      "item": "packaging",
+      "label": "包装方式",
+      "value": "vacuum + desiccant + humidity card",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 11 行（y=454pt）",
+          "quote": "Packaging: vacuum + desiccant + humidity card",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 10 行（x=66,y=1100）",
+          "quote": "Ship in vacuum + desiccant + humidity card",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P08-12",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "blind/buried vias",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P08_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 12 行（y=427pt）",
+          "quote": "Special process: blind/buried vias",
+          "role": "authoritative"
+        },
+        {
+          "file": "P08_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 11 行（x=66,y=1130）",
+          "quote": "Special: blind/buried vias",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "item": "panelization",
+      "a": {
+        "file": "P08_spec.pdf",
+        "value": "2 up routed"
+      },
+      "b": {
+        "file": "P08_drawing.dxf",
+        "value": "2 up V-cut"
+      },
+      "desc": "规格书 PDF 与 CAD 图纸对同一项给出不同取值，资料里没有第三方判定谁更新"
+    }
+  ],
+  "missing_items": [],
+  "handwriting": {
+    "file": "P08_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "PLEASE CONFIRM PANELIZATION\nWE SEE TWO DIFFERENT VALUES",
+    "seed": 1007,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "PLEASE CONFIRM PANELIZATION",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 956
+      },
+      {
+        "line": 2,
+        "text": "WE SEE TWO DIFFERENT VALUES",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 943
+      }
+    ],
+    "size": [
+      1042,
+      346
+    ],
+    "sha256": "ae934d7201cf5e72acd76ea161418b5dec84291f3bd4f3052fed2a8b5d452bf7"
+  },
+  "counts": {
+    "items": 12,
+    "sources": 24,
+    "confirmed": 11,
+    "needs_review": 1
+  }
+}

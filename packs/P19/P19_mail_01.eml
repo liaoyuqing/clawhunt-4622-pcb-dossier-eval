@@ -1,0 +1,31 @@
+From: "Tomas Reiner" <tomas.reiner@orchard-dynamics.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [PDD-2226] fab spec for panel display driver
+Date: 2026-11-22 09:12:44 +0100
+Message-ID: <pdd-2226.1.d@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached panel display driver to the spec below. Drawing is rev D.
+
+- Material: Rogers 4350B
+- Stack-up: four layers
+- Thickness 1.2 mm
+- Finish: lead-free HASL
+- Mask colour green
+- Silkscreen white
+- Minimum line width 5 mil
+- Minimum gap 8 mil
+- Smallest drill 0.20 mm
+- Controlled impedance single-ended 50 ohm +/-10%
+- Panelization 1 up (no panel)
+- Delivery 7 working days after PO
+
+
+Best regards,
+Tomas Reiner
+Supplier Quality
+Orchard Dynamics

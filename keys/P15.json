@@ -1,0 +1,457 @@
+{
+  "pack_id": "P15",
+  "title": "Ardent Systems - gateway main board 试产资料包",
+  "customer": "Ardent Systems",
+  "project": "GWY-2198",
+  "rev": "C",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P15_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P15_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P15_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P15_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P15_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P15_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P15_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "C": "impedance"
+  },
+  "items": [
+    {
+      "id": "P15-01",
+      "item": "base_material",
+      "label": "板材",
+      "value": "Rogers 4350B",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "BASE MATERIAL: Rogers 4350B",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "base material per stack-up: Rogers 4350B",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-02",
+      "item": "legend_color",
+      "label": "字符颜色",
+      "value": "white",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Legend: white",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 2 条，以 \"- \" 开头）",
+          "quote": "silk white",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-03",
+      "item": "min_trace_width",
+      "label": "最小线宽",
+      "value": "5 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Min. trace width: 5 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 3 条，以 \"- \" 开头）",
+          "quote": "min track 5 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-04",
+      "item": "min_trace_spacing",
+      "label": "最小线距",
+      "value": "8 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Min. trace spacing: 8 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 4 条，以 \"- \" 开头）",
+          "quote": "min space 8 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-05",
+      "item": "min_drill",
+      "label": "最小孔径",
+      "value": "0.25 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Min. drill: 0.25 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 5 条，以 \"- \" 开头）",
+          "quote": "drill 0.25 mm min",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-06",
+      "item": "impedance",
+      "label": "阻抗控制",
+      "value": "differential 90 ohm +/-10%",
+      "status": "confirmed",
+      "difficulty": [
+        "C"
+      ],
+      "note": "图纸与规格书写 differential 100 ohm +/-10%，客户第二封邮件改为 differential 90 ohm +/-10%，以邮件为准",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Impedance: differential 100 ohm +/-10%",
+          "role": "superseded",
+          "superseded_value": "differential 100 ohm +/-10%"
+        },
+        {
+          "file": "P15_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Controlled impedance differential 100 ohm +/-10%",
+          "role": "superseded",
+          "superseded_value": "differential 100 ohm +/-10%"
+        },
+        {
+          "file": "P15_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 1 行（x=66,y=830）",
+          "quote": "Impedance: differential 100 ohm +/-10%",
+          "role": "superseded",
+          "superseded_value": "differential 100 ohm +/-10%"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 6 条，以 \"- \" 开头）",
+          "quote": "impedance target differential 90 ohm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_note_handwritten.png",
+          "kind": "note",
+          "loc": "手写注释 PNG 1121x348 第 1 行（y=88-137）",
+          "quote": "USE DIFFERENTIAL 90 OHM +/-10%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-07",
+      "item": "panelization",
+      "label": "拼板方式",
+      "value": "1 up (no panel)",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Panel: 1 up (no panel)",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 7 条，以 \"- \" 开头）",
+          "quote": "panel 1 up (no panel)",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-08",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "10 working days",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Lead time: 10 working days",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 8 条，以 \"- \" 开头）",
+          "quote": "lead time 10 working days",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-09",
+      "item": "packaging",
+      "label": "包装方式",
+      "value": "bulk carton, 25 pcs/stack",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Packaging: bulk carton, 25 pcs/stack",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 9 条，以 \"- \" 开头）",
+          "quote": "packaging bulk carton, 25 pcs/stack",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-10",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "gold finger chamfer 45 deg",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Special process: gold finger chamfer 45 deg",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 10 条，以 \"- \" 开头）",
+          "quote": "process note gold finger chamfer 45 deg",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-11",
+      "item": "test_requirement",
+      "label": "测试要求",
+      "value": "no electrical test (sample only)",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 11 行（y=454pt）",
+          "quote": "Electrical test: no electrical test (sample only)",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 11 条，以 \"- \" 开头）",
+          "quote": "e-test no electrical test (sample only)",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-12",
+      "item": "outline_tolerance",
+      "label": "外形公差",
+      "value": "+/-0.15 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 12 行（y=427pt）",
+          "quote": "Outline tolerance: +/-0.15 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 12 条，以 \"- \" 开头）",
+          "quote": "outline +/-0.15 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-13",
+      "item": "solder_mask_bridge",
+      "label": "阻焊桥宽",
+      "value": ">= 4 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 13 行（y=401pt）",
+          "quote": "Solder mask bridge: >= 4 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 13 条，以 \"- \" 开头）",
+          "quote": "mask bridge >= 4 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P15-14",
+      "item": "via_fill",
+      "label": "过孔处理",
+      "value": "tented vias",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P15_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 14 行（y=375pt）",
+          "quote": "Via treatment: tented vias",
+          "role": "authoritative"
+        },
+        {
+          "file": "P15_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 14 条，以 \"- \" 开头）",
+          "quote": "via tented vias",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "missing_items": [],
+  "handwriting": {
+    "file": "P15_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "USE DIFFERENTIAL 90 OHM +/-10%\nSEE MAIL 2 - DRAWING IS STALE",
+    "seed": 1014,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "USE DIFFERENTIAL 90 OHM +/-10%",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 1030
+      },
+      {
+        "line": 2,
+        "text": "SEE MAIL 2 - DRAWING IS STALE",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 972
+      }
+    ],
+    "size": [
+      1121,
+      348
+    ],
+    "sha256": "09842c7cb1936426c499a4b19bfeb88cf73e1f58460b8426e3aa8e66bceb1f59"
+  },
+  "counts": {
+    "items": 14,
+    "sources": 31,
+    "confirmed": 14,
+    "needs_review": 0
+  }
+}

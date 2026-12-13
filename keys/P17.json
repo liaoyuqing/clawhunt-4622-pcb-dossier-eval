@@ -1,0 +1,345 @@
+{
+  "pack_id": "P17",
+  "title": "Larkspur Controls - RF front-end board 试产资料包",
+  "customer": "Larkspur Controls",
+  "project": "RFE-2212",
+  "rev": "C",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P17_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P17_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P17_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P17_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P17_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P17_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P17_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "E": "outline_tolerance"
+  },
+  "items": [
+    {
+      "id": "P17-01",
+      "item": "base_material",
+      "label": "板材",
+      "value": "FR-4 high Tg 170",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "BASE MATERIAL: FR-4 high Tg 170",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 1 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1600）",
+          "quote": "Laminate FR-4 high Tg 170, UL 94V-0",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-02",
+      "item": "layer_count",
+      "label": "层数",
+      "value": "8",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Layer count: 8 layers",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 2 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1540）",
+          "quote": "Layers: 8L",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-03",
+      "item": "board_thickness",
+      "label": "板厚",
+      "value": "2.0 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Board thickness: 2.0 mm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 3 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1480）",
+          "quote": "Finished thickness 2.0 mm (tolerance +/-0.1 mm)",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-04",
+      "item": "copper_thickness",
+      "label": "铜厚",
+      "value": "1 oz",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Copper weight: 1 oz",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 4 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1420）",
+          "quote": "Copper 1 oz finished",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-05",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "15 working days",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Lead time: 15 working days",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 5 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1360）",
+          "quote": "We need them in 15 working days",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-06",
+      "item": "packaging",
+      "label": "包装方式",
+      "value": "bulk carton, 25 pcs/stack",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Packaging: bulk carton, 25 pcs/stack",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 6 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1300）",
+          "quote": "Ship in bulk carton, 25 pcs/stack",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-07",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "carbon ink",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Special process: carbon ink",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 7 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1240）",
+          "quote": "Special: carbon ink",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-08",
+      "item": "test_requirement",
+      "label": "测试要求",
+      "value": "flying probe 100%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Electrical test: flying probe 100%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 8 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1180）",
+          "quote": "We test with flying probe 100%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-09",
+      "item": "outline_tolerance",
+      "label": "外形公差",
+      "value": "not mentioned",
+      "status": "needs_review",
+      "difficulty": [
+        "E"
+      ],
+      "note": "六种来源全文检索均未提及该项，须标 needs_review 并注明缺失",
+      "sources": []
+    },
+    {
+      "id": "P17-10",
+      "item": "solder_mask_bridge",
+      "label": "阻焊桥宽",
+      "value": ">= 4 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Solder mask bridge: >= 4 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 9 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1120）",
+          "quote": "Web width >= 4 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P17-11",
+      "item": "via_fill",
+      "label": "过孔处理",
+      "value": "open vias",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P17_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Via treatment: open vias",
+          "role": "authoritative"
+        },
+        {
+          "file": "P17_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 10 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1060）",
+          "quote": "Vias: open vias",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "missing_items": [
+    "outline_tolerance"
+  ],
+  "handwriting": {
+    "file": "P17_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "SHIP TO DOCK 3\nATTN WAREHOUSE RECEIVING",
+    "seed": 1016,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "SHIP TO DOCK 3",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 521
+      },
+      {
+        "line": 2,
+        "text": "ATTN WAREHOUSE RECEIVING",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 853
+      }
+    ],
+    "size": [
+      944,
+      344
+    ],
+    "sha256": "b779bfb8fd6d88d3caaa6f9c216be3eda30299ee461e11bd1beaa3d600134ef6"
+  },
+  "counts": {
+    "items": 11,
+    "sources": 20,
+    "confirmed": 10,
+    "needs_review": 1
+  }
+}

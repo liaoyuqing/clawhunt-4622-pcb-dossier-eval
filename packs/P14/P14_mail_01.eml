@@ -1,0 +1,31 @@
+From: "Tomas Reiner" <tomas.reiner@kestrel-robotics.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [PWR-2191] fab spec for power distribution board
+Date: 2026-11-17 09:12:44 +0100
+Message-ID: <pwr-2191.1.c@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached power distribution board to the spec below. Drawing is rev C.
+
+- Copper 1 oz finished
+- Surface treatment immersion tin
+- Solder mask colour green both sides
+- Trace width 4 mil min
+- Spacing 6 mil min
+- Min hole size 0.30 mm
+- Impedance control differential 100 ohm +/-10%
+- Delivery format 4 up V-cut
+- We need them in 15 working days
+- Ship in vacuum + desiccant + humidity card
+- Special: castellated holes
+- We test with flying probe 100%
+
+
+Best regards,
+Tomas Reiner
+Supplier Quality
+Kestrel Robotics

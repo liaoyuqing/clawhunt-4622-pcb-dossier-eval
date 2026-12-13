@@ -1,0 +1,116 @@
+{
+ "pack_id": "P11",
+ "items": [
+  {
+   "item": "base_material",
+   "value": "Rogers 4350B",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "layer_count",
+   "value": "4 layers",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "board_thickness",
+   "value": "1.2 mm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "copper_thickness",
+   "value": "2 oz",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "bulk carton, 25 pcs/stack",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "special_process",
+   "value": "gold finger chamfer 45 deg",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "test_requirement",
+   "value": "flying probe 100%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "outline_tolerance",
+   "value": "+/-0.15 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "solder_mask_bridge",
+   "value": ">= 4 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "via_fill",
+   "value": "open vias",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P11_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

@@ -1,0 +1,382 @@
+{
+  "pack_id": "P07",
+  "title": "Orchard Dynamics - RF front-end board 试产资料包",
+  "customer": "Orchard Dynamics",
+  "project": "RFE-2142",
+  "rev": "D",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P07_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P07_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P07_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P07_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P07_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P07_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P07_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "C": "surface_finish"
+  },
+  "items": [
+    {
+      "id": "P07-01",
+      "item": "base_material",
+      "label": "板材",
+      "value": "Rogers 4350B",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "BASE MATERIAL: Rogers 4350B",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 1 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1600）",
+          "quote": "Material: Rogers 4350B",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-02",
+      "item": "layer_count",
+      "label": "层数",
+      "value": "4",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Layer count: 4 layers",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 2 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1540）",
+          "quote": "Stack-up: four layers",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-03",
+      "item": "board_thickness",
+      "label": "板厚",
+      "value": "1.2 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Board thickness: 1.2 mm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 3 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1480）",
+          "quote": "Thickness 1.2 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-04",
+      "item": "copper_thickness",
+      "label": "铜厚",
+      "value": "2 oz",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Copper weight: 2 oz",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 4 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1420）",
+          "quote": "Outer copper 2 oz",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-05",
+      "item": "surface_finish",
+      "label": "表面处理",
+      "value": "lead-free HASL",
+      "status": "confirmed",
+      "difficulty": [
+        "C"
+      ],
+      "note": "图纸与规格书写 ENIG (1 u\" Au)，客户第二封邮件改为 lead-free HASL，以邮件为准",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Surface finish: ENIG (1 u\" Au)",
+          "role": "superseded",
+          "superseded_value": "ENIG (1 u\" Au)"
+        },
+        {
+          "file": "P07_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Finish: ENIG (1 u\" Au)",
+          "role": "superseded",
+          "superseded_value": "ENIG (1 u\" Au)"
+        },
+        {
+          "file": "P07_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 1 行（x=66,y=830）",
+          "quote": "Surface finish: ENIG (1 u\" Au)",
+          "role": "superseded",
+          "superseded_value": "ENIG (1 u\" Au)"
+        },
+        {
+          "file": "P07_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "pad finish lead-free HASL",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_note_handwritten.png",
+          "kind": "note",
+          "loc": "手写注释 PNG 1070x346 第 1 行（y=88-137）",
+          "quote": "USE LEAD-FREE HASL",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-06",
+      "item": "mask_color",
+      "label": "阻焊颜色",
+      "value": "green",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Solder mask: green",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 5 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1360）",
+          "quote": "Mask colour green",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-07",
+      "item": "legend_color",
+      "label": "字符颜色",
+      "value": "white",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Legend: white",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 6 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1300）",
+          "quote": "Silkscreen white",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-08",
+      "item": "min_trace_width",
+      "label": "最小线宽",
+      "value": "5 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Min. trace width: 5 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 7 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1240）",
+          "quote": "Minimum line width 5 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-09",
+      "item": "min_trace_spacing",
+      "label": "最小线距",
+      "value": "8 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Min. trace spacing: 8 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 8 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1180）",
+          "quote": "Minimum gap 8 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-10",
+      "item": "min_drill",
+      "label": "最小孔径",
+      "value": "0.20 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Min. drill: 0.20 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 9 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1120）",
+          "quote": "Smallest drill 0.20 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P07-11",
+      "item": "impedance",
+      "label": "阻抗控制",
+      "value": "single-ended 50 ohm +/-10%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P07_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 11 行（y=454pt）",
+          "quote": "Impedance: single-ended 50 ohm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P07_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 10 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1060）",
+          "quote": "Controlled impedance single-ended 50 ohm +/-10%",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "missing_items": [],
+  "handwriting": {
+    "file": "P07_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "USE LEAD-FREE HASL\nSEE MAIL 2 - DRAWING IS STALE",
+    "seed": 1006,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "USE LEAD-FREE HASL",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 660
+      },
+      {
+        "line": 2,
+        "text": "SEE MAIL 2 - DRAWING IS STALE",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 981
+      }
+    ],
+    "size": [
+      1070,
+      346
+    ],
+    "sha256": "81d64d332b05cfe0b1e6fab59ca4c40c3a7f7f26722018f38c621a77e9d855fe"
+  },
+  "counts": {
+    "items": 11,
+    "sources": 25,
+    "confirmed": 11,
+    "needs_review": 0
+  }
+}

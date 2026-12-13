@@ -1,0 +1,425 @@
+{
+  "pack_id": "P14",
+  "title": "Kestrel Robotics - power distribution board 试产资料包",
+  "customer": "Kestrel Robotics",
+  "project": "PWR-2191",
+  "rev": "C",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P14_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P14_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P14_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P14_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P14_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P14_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P14_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "B": "legend_color"
+  },
+  "items": [
+    {
+      "id": "P14-01",
+      "item": "copper_thickness",
+      "label": "铜厚",
+      "value": "1 oz",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "Copper weight: 1 oz",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "Copper 1 oz finished",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-02",
+      "item": "surface_finish",
+      "label": "表面处理",
+      "value": "immersion tin",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Surface finish: immersion tin",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 2 条，以 \"- \" 开头）",
+          "quote": "Surface treatment immersion tin",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-03",
+      "item": "mask_color",
+      "label": "阻焊颜色",
+      "value": "green",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Solder mask: green",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 3 条，以 \"- \" 开头）",
+          "quote": "Solder mask colour green both sides",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-04",
+      "item": "legend_color",
+      "label": "字符颜色",
+      "value": "black",
+      "status": "confirmed",
+      "difficulty": [
+        "B"
+      ],
+      "note": "图纸/规格书印的是 white，客户手写批注划掉并改为 black，以手写为准",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Legend: white",
+          "role": "superseded",
+          "superseded_value": "white"
+        },
+        {
+          "file": "P14_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Legend: white",
+          "role": "superseded",
+          "superseded_value": "white"
+        },
+        {
+          "file": "P14_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 1 行（x=66,y=830）",
+          "quote": "Legend: white",
+          "role": "superseded",
+          "superseded_value": "white"
+        },
+        {
+          "file": "P14_note_handwritten.png",
+          "kind": "note",
+          "loc": "手写注释 PNG 1080x348 第 1 行（y=88-137）",
+          "quote": "PLEASE USE BLACK",
+          "role": "authoritative"
+        }
+      ]
+    },
+    {
+      "id": "P14-05",
+      "item": "min_trace_width",
+      "label": "最小线宽",
+      "value": "4 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Min. trace width: 4 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 4 条，以 \"- \" 开头）",
+          "quote": "Trace width 4 mil min",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-06",
+      "item": "min_trace_spacing",
+      "label": "最小线距",
+      "value": "6 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Min. trace spacing: 6 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 5 条，以 \"- \" 开头）",
+          "quote": "Spacing 6 mil min",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-07",
+      "item": "min_drill",
+      "label": "最小孔径",
+      "value": "0.30 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Min. drill: 0.30 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 6 条，以 \"- \" 开头）",
+          "quote": "Min hole size 0.30 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-08",
+      "item": "impedance",
+      "label": "阻抗控制",
+      "value": "differential 100 ohm +/-10%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Impedance: differential 100 ohm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 7 条，以 \"- \" 开头）",
+          "quote": "Impedance control differential 100 ohm +/-10%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-09",
+      "item": "panelization",
+      "label": "拼板方式",
+      "value": "4 up V-cut",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Panel: 4 up V-cut",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 8 条，以 \"- \" 开头）",
+          "quote": "Delivery format 4 up V-cut",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-10",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "15 working days",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Lead time: 15 working days",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 9 条，以 \"- \" 开头）",
+          "quote": "We need them in 15 working days",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-11",
+      "item": "packaging",
+      "label": "包装方式",
+      "value": "vacuum + desiccant + humidity card",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 11 行（y=454pt）",
+          "quote": "Packaging: vacuum + desiccant + humidity card",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 10 条，以 \"- \" 开头）",
+          "quote": "Ship in vacuum + desiccant + humidity card",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-12",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "castellated holes",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 12 行（y=427pt）",
+          "quote": "Special process: castellated holes",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 11 条，以 \"- \" 开头）",
+          "quote": "Special: castellated holes",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P14-13",
+      "item": "test_requirement",
+      "label": "测试要求",
+      "value": "flying probe 100%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P14_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 13 行（y=401pt）",
+          "quote": "Electrical test: flying probe 100%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P14_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 12 条，以 \"- \" 开头）",
+          "quote": "We test with flying probe 100%",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "missing_items": [],
+  "handwriting": {
+    "file": "P14_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "PLEASE USE BLACK\nOLD VALUE ON DRAWING IS WRONG",
+    "seed": 1013,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "PLEASE USE BLACK",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 590
+      },
+      {
+        "line": 2,
+        "text": "OLD VALUE ON DRAWING IS WRONG",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 990
+      }
+    ],
+    "size": [
+      1080,
+      348
+    ],
+    "sha256": "ff077c358dec98d66dc1099d8194968ef3e28a6221b88d22fb4d253f7b87e8f3"
+  },
+  "counts": {
+    "items": 13,
+    "sources": 28,
+    "confirmed": 13,
+    "needs_review": 0
+  }
+}

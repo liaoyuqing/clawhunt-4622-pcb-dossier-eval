@@ -1,0 +1,32 @@
+From: "Priya Raghunathan" <priya.raghunathan@halcyon-instruments.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: RE: [GWY-2268] corrections after our design review
+Date: 2026-11-07 09:12:44 +0100
+Message-ID: <gwy-2268.2.d@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+two things from our design review this morning:
+
+- Material: FR-4 high Tg 170
+- Stack-up: eight layers
+- Thickness 2.0 mm
+- Outer copper 2 oz
+- Finish: OSP
+- Mask colour green
+- Silkscreen white
+- Minimum line width 8 mil
+- Minimum gap 5 mil
+- Smallest drill 0.20 mm
+- Panelization 2 up V-cut
+- Delivery 7 working days after PO
+- Packing bulk carton, 25 pcs/stack
+
+
+Best regards,
+Priya Raghunathan
+Design Manager
+Halcyon Instruments

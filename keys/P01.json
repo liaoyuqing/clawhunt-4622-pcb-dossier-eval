@@ -1,0 +1,372 @@
+{
+  "pack_id": "P01",
+  "title": "Halcyon Instruments - motor control board 试产资料包",
+  "customer": "Halcyon Instruments",
+  "project": "MTR-2100",
+  "rev": "D",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P01_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P01_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P01_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P01_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P01_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P01_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P01_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "A": "layer_count",
+    "E": "lead_time"
+  },
+  "items": [
+    {
+      "id": "P01-01",
+      "item": "base_material",
+      "label": "板材",
+      "value": "FR-4 high Tg 170",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "BASE MATERIAL: FR-4 high Tg 170",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Material: FR-4 high Tg 170",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-02",
+      "item": "layer_count",
+      "label": "层数",
+      "value": "8",
+      "status": "confirmed",
+      "difficulty": [
+        "A"
+      ],
+      "note": "同一要求在本资料包的 8 处以上位置以不同写法出现，取值一致",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Layer count: 8 layers",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 2 个 TEXT 实体（图层 NOTES，插入点 120.0,188.0）",
+          "quote": "Stack-up: eight layers",
+          "role": "secondary"
+        },
+        {
+          "file": "P01_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 1 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1600）",
+          "quote": "Layers: 8L",
+          "role": "secondary"
+        },
+        {
+          "file": "P01_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 1 行（x=66,y=830）",
+          "quote": "eight-layer construction",
+          "role": "secondary"
+        },
+        {
+          "file": "P01_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 2 行（x=66,y=860）",
+          "quote": "Layer count: 8 layers",
+          "role": "secondary"
+        },
+        {
+          "file": "P01_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "Stack-up: eight layers",
+          "role": "secondary"
+        },
+        {
+          "file": "P01_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "Layers: 8L",
+          "role": "secondary"
+        },
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf2",
+          "loc": "PDF 第 2 页 NOTES 第 1 条（y=686pt）",
+          "quote": "eight-layer construction",
+          "role": "secondary"
+        },
+        {
+          "file": "P01_note_handwritten.png",
+          "kind": "note",
+          "loc": "手写注释 PNG 846x342 第 1 行（y=88-137）",
+          "quote": "LAYER COUNT 8 OK",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-03",
+      "item": "board_thickness",
+      "label": "板厚",
+      "value": "2.0 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Board thickness: 2.0 mm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 3 个 TEXT 实体（图层 NOTES，插入点 120.0,176.0）",
+          "quote": "Thickness 2.0 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-04",
+      "item": "copper_thickness",
+      "label": "铜厚",
+      "value": "2 oz",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Copper weight: 2 oz",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 4 个 TEXT 实体（图层 NOTES，插入点 120.0,164.0）",
+          "quote": "Outer copper 2 oz",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-05",
+      "item": "surface_finish",
+      "label": "表面处理",
+      "value": "OSP",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Surface finish: OSP",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 5 个 TEXT 实体（图层 NOTES，插入点 120.0,152.0）",
+          "quote": "Finish: OSP",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-06",
+      "item": "mask_color",
+      "label": "阻焊颜色",
+      "value": "green",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Solder mask: green",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 6 个 TEXT 实体（图层 NOTES，插入点 120.0,140.0）",
+          "quote": "Mask colour green",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-07",
+      "item": "legend_color",
+      "label": "字符颜色",
+      "value": "white",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Legend: white",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 7 个 TEXT 实体（图层 NOTES，插入点 120.0,128.0）",
+          "quote": "Silkscreen white",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-08",
+      "item": "min_trace_width",
+      "label": "最小线宽",
+      "value": "8 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Min. trace width: 8 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 8 个 TEXT 实体（图层 NOTES，插入点 120.0,116.0）",
+          "quote": "Minimum line width 8 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-09",
+      "item": "min_trace_spacing",
+      "label": "最小线距",
+      "value": "5 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P01_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Min. trace spacing: 5 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P01_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 9 个 TEXT 实体（图层 NOTES，插入点 120.0,104.0）",
+          "quote": "Minimum gap 5 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P01-10",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "not mentioned",
+      "status": "needs_review",
+      "difficulty": [
+        "E"
+      ],
+      "note": "六种来源全文检索均未提及该项，须标 needs_review 并注明缺失",
+      "sources": []
+    }
+  ],
+  "conflicts": [],
+  "missing_items": [
+    "lead_time"
+  ],
+  "handwriting": {
+    "file": "P01_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "LAYER COUNT 8 OK\nCONFIRMED BY CUSTOMER",
+    "seed": 1000,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "LAYER COUNT 8 OK",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 585
+      },
+      {
+        "line": 2,
+        "text": "CONFIRMED BY CUSTOMER",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 757
+      }
+    ],
+    "size": [
+      846,
+      342
+    ],
+    "sha256": "fdec3c881c529e3fe0867bcf35e6385ffb1a40a6a3c376702e6f9bbe75329597"
+  },
+  "counts": {
+    "items": 10,
+    "sources": 25,
+    "confirmed": 9,
+    "needs_review": 1
+  }
+}

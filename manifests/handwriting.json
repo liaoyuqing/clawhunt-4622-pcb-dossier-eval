@@ -1,0 +1,905 @@
+{
+  "renderer": "stroke-vector",
+  "notes": [
+    {
+      "pack_id": "P01",
+      "file": "P01_note_handwritten.png",
+      "text": "LAYER COUNT 8 OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1000,
+      "size_pt": 38,
+      "size": [
+        846,
+        342
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "LAYER COUNT 8 OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 585
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 757
+        }
+      ],
+      "sha256": "fdec3c881c529e3fe0867bcf35e6385ffb1a40a6a3c376702e6f9bbe75329597"
+    },
+    {
+      "pack_id": "P02",
+      "file": "P02_note_handwritten.png",
+      "text": "MIN TRACE WIDTH 4 MIL OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1001,
+      "size_pt": 38,
+      "size": [
+        916,
+        344
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "MIN TRACE WIDTH 4 MIL OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 830
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 746
+        }
+      ],
+      "sha256": "3f68ac238b630e1426af3eb244db803aadc3cd7c21325786ed6b445ddce0a9fc"
+    },
+    {
+      "pack_id": "P03",
+      "file": "P03_note_handwritten.png",
+      "text": "PLEASE USE 5 MIL\nOLD VALUE ON DRAWING IS WRONG",
+      "seed": 1002,
+      "size_pt": 38,
+      "size": [
+        1080,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE USE 5 MIL",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 578
+        },
+        {
+          "line": 2,
+          "text": "OLD VALUE ON DRAWING IS WRONG",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 990
+        }
+      ],
+      "sha256": "0e6c6dcf401d25221aa7f9ab41aef6346733047bd8a768b8a39c85d2915449b7"
+    },
+    {
+      "pack_id": "P04",
+      "file": "P04_note_handwritten.png",
+      "text": "USE FIXTURE TEST 100%\nSEE MAIL 2 - DRAWING IS STALE",
+      "seed": 1003,
+      "size_pt": 38,
+      "size": [
+        1070,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "USE FIXTURE TEST 100%",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 741
+        },
+        {
+          "line": 2,
+          "text": "SEE MAIL 2 - DRAWING IS STALE",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 986
+        }
+      ],
+      "sha256": "1225774614331bf16e61a8105caa46261fe05b4e8cd72aea368b6d83b10ac3af"
+    },
+    {
+      "pack_id": "P05",
+      "file": "P05_note_handwritten.png",
+      "text": "BOARD THICKNESS 2.0 MM OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1004,
+      "size_pt": 38,
+      "size": [
+        958,
+        344
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "BOARD THICKNESS 2.0 MM OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 872
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 746
+        }
+      ],
+      "sha256": "c4ef36537d225f58e52ca0722830dc8da7d39c9e9ae09211009b5610d7773ed6"
+    },
+    {
+      "pack_id": "P06",
+      "file": "P06_note_handwritten.png",
+      "text": "PLEASE USE GREEN\nOLD VALUE ON DRAWING IS WRONG",
+      "seed": 1005,
+      "size_pt": 38,
+      "size": [
+        1080,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE USE GREEN",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 594
+        },
+        {
+          "line": 2,
+          "text": "OLD VALUE ON DRAWING IS WRONG",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 986
+        }
+      ],
+      "sha256": "93e88b4e2eb841848e8420b3bf8be1916e1e99af2e4a50b4e535dd888fbc7ba8"
+    },
+    {
+      "pack_id": "P07",
+      "file": "P07_note_handwritten.png",
+      "text": "USE LEAD-FREE HASL\nSEE MAIL 2 - DRAWING IS STALE",
+      "seed": 1006,
+      "size_pt": 38,
+      "size": [
+        1070,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "USE LEAD-FREE HASL",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 660
+        },
+        {
+          "line": 2,
+          "text": "SEE MAIL 2 - DRAWING IS STALE",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 981
+        }
+      ],
+      "sha256": "81d64d332b05cfe0b1e6fab59ca4c40c3a7f7f26722018f38c621a77e9d855fe"
+    },
+    {
+      "pack_id": "P08",
+      "file": "P08_note_handwritten.png",
+      "text": "PLEASE CONFIRM PANELIZATION\nWE SEE TWO DIFFERENT VALUES",
+      "seed": 1007,
+      "size_pt": 38,
+      "size": [
+        1042,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE CONFIRM PANELIZATION",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 956
+        },
+        {
+          "line": 2,
+          "text": "WE SEE TWO DIFFERENT VALUES",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 943
+        }
+      ],
+      "sha256": "ae934d7201cf5e72acd76ea161418b5dec84291f3bd4f3052fed2a8b5d452bf7"
+    },
+    {
+      "pack_id": "P09",
+      "file": "P09_note_handwritten.png",
+      "text": "LAYER COUNT 8 OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1008,
+      "size_pt": 38,
+      "size": [
+        846,
+        342
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "LAYER COUNT 8 OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 579
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 761
+        }
+      ],
+      "sha256": "b2a232f6e8f736af9c5b0b2fe8267c1cc861cbf73e3ce0a1689a32748809ad0a"
+    },
+    {
+      "pack_id": "P10",
+      "file": "P10_note_handwritten.png",
+      "text": "PLEASE USE 4 MIL\nOLD VALUE ON DRAWING IS WRONG",
+      "seed": 1009,
+      "size_pt": 38,
+      "size": [
+        1080,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE USE 4 MIL",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 579
+        },
+        {
+          "line": 2,
+          "text": "OLD VALUE ON DRAWING IS WRONG",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 993
+        }
+      ],
+      "sha256": "6cc855dbc10554f61a9c79c9770db23b311b326d6d702f435631ad108885a398"
+    },
+    {
+      "pack_id": "P11",
+      "file": "P11_note_handwritten.png",
+      "text": "USE 1 OZ\nSEE MAIL 2 - DRAWING IS STALE",
+      "seed": 1010,
+      "size_pt": 38,
+      "size": [
+        1070,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "USE 1 OZ",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 335
+        },
+        {
+          "line": 2,
+          "text": "SEE MAIL 2 - DRAWING IS STALE",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 983
+        }
+      ],
+      "sha256": "ad9a50dc76988146be321cc8c6312de7a9b88c924a4c365bcb23cf5c86cafe47"
+    },
+    {
+      "pack_id": "P12",
+      "file": "P12_note_handwritten.png",
+      "text": "PLEASE CONFIRM COPPER THICKNESS\nWE SEE TWO DIFFERENT VALUES",
+      "seed": 1011,
+      "size_pt": 38,
+      "size": [
+        1163,
+        350
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE CONFIRM COPPER THICKNESS",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 1066
+        },
+        {
+          "line": 2,
+          "text": "WE SEE TWO DIFFERENT VALUES",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 925
+        }
+      ],
+      "sha256": "571ecbcb6385459e404dc52e7ec2f4fe28def1c79e5d3fe403eacb312f264148"
+    },
+    {
+      "pack_id": "P13",
+      "file": "P13_note_handwritten.png",
+      "text": "BOARD THICKNESS 2.0 MM OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1012,
+      "size_pt": 38,
+      "size": [
+        958,
+        344
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "BOARD THICKNESS 2.0 MM OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 853
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 749
+        }
+      ],
+      "sha256": "6df93e075c0c36bdbda4ef77425bd7a4fe634deda4f83f0201b735463a3aca1a"
+    },
+    {
+      "pack_id": "P14",
+      "file": "P14_note_handwritten.png",
+      "text": "PLEASE USE BLACK\nOLD VALUE ON DRAWING IS WRONG",
+      "seed": 1013,
+      "size_pt": 38,
+      "size": [
+        1080,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE USE BLACK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 590
+        },
+        {
+          "line": 2,
+          "text": "OLD VALUE ON DRAWING IS WRONG",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 990
+        }
+      ],
+      "sha256": "ff077c358dec98d66dc1099d8194968ef3e28a6221b88d22fb4d253f7b87e8f3"
+    },
+    {
+      "pack_id": "P15",
+      "file": "P15_note_handwritten.png",
+      "text": "USE DIFFERENTIAL 90 OHM +/-10%\nSEE MAIL 2 - DRAWING IS STALE",
+      "seed": 1014,
+      "size_pt": 38,
+      "size": [
+        1121,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "USE DIFFERENTIAL 90 OHM +/-10%",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 1030
+        },
+        {
+          "line": 2,
+          "text": "SEE MAIL 2 - DRAWING IS STALE",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 972
+        }
+      ],
+      "sha256": "09842c7cb1936426c499a4b19bfeb88cf73e1f58460b8426e3aa8e66bceb1f59"
+    },
+    {
+      "pack_id": "P16",
+      "file": "P16_note_handwritten.png",
+      "text": "PLEASE CONFIRM SURFACE FINISH\nWE SEE TWO DIFFERENT VALUES",
+      "seed": 1015,
+      "size_pt": 38,
+      "size": [
+        1098,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE CONFIRM SURFACE FINISH",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 1008
+        },
+        {
+          "line": 2,
+          "text": "WE SEE TWO DIFFERENT VALUES",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 933
+        }
+      ],
+      "sha256": "570cb01fa0ba17d1acab81942979b8b4796117da423a3c002b1309df24f0314b"
+    },
+    {
+      "pack_id": "P17",
+      "file": "P17_note_handwritten.png",
+      "text": "SHIP TO DOCK 3\nATTN WAREHOUSE RECEIVING",
+      "seed": 1016,
+      "size_pt": 38,
+      "size": [
+        944,
+        344
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "SHIP TO DOCK 3",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 521
+        },
+        {
+          "line": 2,
+          "text": "ATTN WAREHOUSE RECEIVING",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 853
+        }
+      ],
+      "sha256": "b779bfb8fd6d88d3caaa6f9c216be3eda30299ee461e11bd1beaa3d600134ef6"
+    },
+    {
+      "pack_id": "P18",
+      "file": "P18_note_handwritten.png",
+      "text": "MIN TRACE WIDTH 4 MIL OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1017,
+      "size_pt": 38,
+      "size": [
+        916,
+        344
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "MIN TRACE WIDTH 4 MIL OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 823
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 761
+        }
+      ],
+      "sha256": "235005de41a86c607f4a5865178d19cba777ef623f872152fe320ddc7b517532"
+    },
+    {
+      "pack_id": "P19",
+      "file": "P19_note_handwritten.png",
+      "text": "PLEASE USE 2 OZ\nOLD VALUE ON DRAWING IS WRONG",
+      "seed": 1018,
+      "size_pt": 38,
+      "size": [
+        1080,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE USE 2 OZ",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 548
+        },
+        {
+          "line": 2,
+          "text": "OLD VALUE ON DRAWING IS WRONG",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 992
+        }
+      ],
+      "sha256": "d922191cd3c26124eb26fde951fbeaecbcffeefa9838a2861f68e2fcc30bca4a"
+    },
+    {
+      "pack_id": "P20",
+      "file": "P20_note_handwritten.png",
+      "text": "USE 15 WORKING DAYS\nSEE MAIL 2 - DRAWING IS STALE",
+      "seed": 1019,
+      "size_pt": 38,
+      "size": [
+        1070,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "USE 15 WORKING DAYS",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 673
+        },
+        {
+          "line": 2,
+          "text": "SEE MAIL 2 - DRAWING IS STALE",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 975
+        }
+      ],
+      "sha256": "1fa2b26c4b530ffdee03e869ad05218dd2e2373b44c2526b860ec10b387b1896"
+    },
+    {
+      "pack_id": "P21",
+      "file": "P21_note_handwritten.png",
+      "text": "PLEASE CONFIRM VIA FILL\nWE SEE TWO DIFFERENT VALUES",
+      "seed": 1020,
+      "size_pt": 38,
+      "size": [
+        1023,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE CONFIRM VIA FILL",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 805
+        },
+        {
+          "line": 2,
+          "text": "WE SEE TWO DIFFERENT VALUES",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 929
+        }
+      ],
+      "sha256": "a8f67e18b9c215e96897ce138cb998c61ac271e056a2599a9b799daecec3b01c"
+    },
+    {
+      "pack_id": "P22",
+      "file": "P22_note_handwritten.png",
+      "text": "MASK COLOR GREEN OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1021,
+      "size_pt": 38,
+      "size": [
+        846,
+        342
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "MASK COLOR GREEN OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 676
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 753
+        }
+      ],
+      "sha256": "db02b52bb68ea412a9b726fa808575f2a966e34cd14545747b68dae6b605cdfe"
+    },
+    {
+      "pack_id": "P23",
+      "file": "P23_note_handwritten.png",
+      "text": "PLEASE USE 1.2 MM\nOLD VALUE ON DRAWING IS WRONG",
+      "seed": 1022,
+      "size_pt": 38,
+      "size": [
+        1080,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE USE 1.2 MM",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 610
+        },
+        {
+          "line": 2,
+          "text": "OLD VALUE ON DRAWING IS WRONG",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 989
+        }
+      ],
+      "sha256": "c84a86ebb28b5807e9bdbdc0fa586c5fd0b2c29f8f7cac47d3397c623209d681"
+    },
+    {
+      "pack_id": "P24",
+      "file": "P24_note_handwritten.png",
+      "text": "USE 6 MIL\nSEE MAIL 2 - DRAWING IS STALE",
+      "seed": 1023,
+      "size_pt": 38,
+      "size": [
+        1070,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "USE 6 MIL",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 359
+        },
+        {
+          "line": 2,
+          "text": "SEE MAIL 2 - DRAWING IS STALE",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 972
+        }
+      ],
+      "sha256": "b51c3629053ffb834ed57e1fb79a3a646b7db5029ffd5b54df86b0360a5b0372"
+    },
+    {
+      "pack_id": "P25",
+      "file": "P25_note_handwritten.png",
+      "text": "PLEASE CONFIRM IMPEDANCE\nWE SEE TWO DIFFERENT VALUES",
+      "seed": 1024,
+      "size_pt": 38,
+      "size": [
+        1023,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE CONFIRM IMPEDANCE",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 863
+        },
+        {
+          "line": 2,
+          "text": "WE SEE TWO DIFFERENT VALUES",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 925
+        }
+      ],
+      "sha256": "3dd11f91f1412c141ecde99b67f5d11797468f001d8ab5284bd7f491e8726ba4"
+    },
+    {
+      "pack_id": "P26",
+      "file": "P26_note_handwritten.png",
+      "text": "MIN TRACE WIDTH 4 MIL OK\nCONFIRMED BY CUSTOMER",
+      "seed": 1025,
+      "size_pt": 38,
+      "size": [
+        916,
+        344
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "MIN TRACE WIDTH 4 MIL OK",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 824
+        },
+        {
+          "line": 2,
+          "text": "CONFIRMED BY CUSTOMER",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 751
+        }
+      ],
+      "sha256": "5c8056b13fad4c187bd6f6ff2f75d5d07529a4e5de49b58dfb9b27d046f58aaa"
+    },
+    {
+      "pack_id": "P27",
+      "file": "P27_note_handwritten.png",
+      "text": "PLEASE USE GREEN\nOLD VALUE ON DRAWING IS WRONG",
+      "seed": 1026,
+      "size_pt": 38,
+      "size": [
+        1080,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE USE GREEN",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 586
+        },
+        {
+          "line": 2,
+          "text": "OLD VALUE ON DRAWING IS WRONG",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 981
+        }
+      ],
+      "sha256": "21556a6a7db0d6a5fd761acd0401df7043bf06724416240a0ea4124b1412eb10"
+    },
+    {
+      "pack_id": "P28",
+      "file": "P28_note_handwritten.png",
+      "text": "USE FIXTURE TEST 100%\nSEE MAIL 2 - DRAWING IS STALE",
+      "seed": 1027,
+      "size_pt": 38,
+      "size": [
+        1070,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "USE FIXTURE TEST 100%",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 737
+        },
+        {
+          "line": 2,
+          "text": "SEE MAIL 2 - DRAWING IS STALE",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 979
+        }
+      ],
+      "sha256": "d43648e9bae66d0a1ac01f92d2165510d3397255765568abd4e840fca5e558b6"
+    },
+    {
+      "pack_id": "P29",
+      "file": "P29_note_handwritten.png",
+      "text": "PLEASE CONFIRM PANELIZATION\nWE SEE TWO DIFFERENT VALUES",
+      "seed": 1028,
+      "size_pt": 38,
+      "size": [
+        1042,
+        346
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE CONFIRM PANELIZATION",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 947
+        },
+        {
+          "line": 2,
+          "text": "WE SEE TWO DIFFERENT VALUES",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 931
+        }
+      ],
+      "sha256": "6c3ae02e1c755f1fa84a308bc3862a9035a31c445369b2868e160214afd6e313"
+    },
+    {
+      "pack_id": "P30",
+      "file": "P30_note_handwritten.png",
+      "text": "PLEASE CONFIRM SURFACE FINISH\nWE SEE TWO DIFFERENT VALUES",
+      "seed": 1029,
+      "size_pt": 38,
+      "size": [
+        1098,
+        348
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "PLEASE CONFIRM SURFACE FINISH",
+          "y0": 88,
+          "y1": 137,
+          "x0": 35,
+          "x1": 997
+        },
+        {
+          "line": 2,
+          "text": "WE SEE TWO DIFFERENT VALUES",
+          "y0": 158,
+          "y1": 207,
+          "x0": 35,
+          "x1": 935
+        }
+      ],
+      "sha256": "d88082d2498f9f7102276b3ce2a399f03ea93f1a55d7481cb376e0da66adf54d"
+    }
+  ]
+}

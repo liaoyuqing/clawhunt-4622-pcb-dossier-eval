@@ -1,0 +1,31 @@
+From: "Tomas Reiner" <tomas.reiner@tessera-energy.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [PWR-2261] fab spec for power distribution board
+Date: 2026-11-06 09:12:44 +0100
+Message-ID: <pwr-2261.1.c@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached power distribution board to the spec below. Drawing is rev C.
+
+- base material per stack-up: FR-4
+- six-layer construction
+- board thickness 1.6 mm after plating
+- copper thickness 1 oz outer / 0.5 oz inner
+- pad finish ENIG (1 u" Au)
+- mask green
+- silk black
+- min space 4 mil
+- drill 0.25 mm min
+- outline +/-0.10 mm
+- mask bridge >= 5 mil
+- via tented vias
+
+
+Best regards,
+Tomas Reiner
+Supplier Quality
+Tessera Energy

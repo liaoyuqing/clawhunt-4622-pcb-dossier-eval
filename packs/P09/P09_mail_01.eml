@@ -1,0 +1,32 @@
+From: "Tomas Reiner" <tomas.reiner@marlin-sensors.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [PDD-2156] fab spec for panel display driver
+Date: 2026-11-12 09:12:44 +0100
+Message-ID: <pdd-2156.1.c@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached panel display driver to the spec below. Drawing is rev C.
+
+- Stack-up: eight layers
+- min track 8 mil
+- min space 5 mil
+- drill 0.25 mm min
+- impedance target differential 90 ohm +/-10%
+- panel 2 up V-cut
+- lead time 10 working days
+- packaging bulk carton, 25 pcs/stack
+- process note carbon ink
+- e-test no electrical test (sample only)
+- outline +/-0.15 mm
+- mask bridge >= 4 mil
+- via tented vias
+
+
+Best regards,
+Tomas Reiner
+Supplier Quality
+Marlin Sensors

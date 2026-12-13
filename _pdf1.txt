@@ -1,0 +1,17 @@
+FABRICATION SPECIFICATION
+Project MTR-2100   P/N MTR-4000-D   Rev D   Page 1 - requirements
+BASE MATERIAL: FR-4 high Tg 170
+Layer count: 8 layers
+Board thickness: 2.0 mm +/-10%
+Copper weight: 2 oz
+Surface finish: OSP
+Solder mask: green
+Legend: white
+Min. trace width: 8 mil
+Min. trace spacing: 5 mil
+Board size: 120.0 x 70.0 mm
+Min. annular ring 4 mil, no breakout
+Bow and twist <= 0.75%
+UL marking and date code on both sides
+Moisture sensitivity level 3, bake before reflow if opened > 168 h
+This specification is issued by the customer and overrides the drawing where it is newer.

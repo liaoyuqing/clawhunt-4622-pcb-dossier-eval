@@ -1,0 +1,105 @@
+{
+ "pack_id": "P26",
+ "items": [
+  {
+   "item": "min_trace_width",
+   "value": "4 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_spacing",
+   "value": "6 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "min_drill",
+   "value": "0.30 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "impedance",
+   "value": "differential 100 ohm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "panelization",
+   "value": "4 up V-cut",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "lead_time",
+   "value": "15 working days",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "vacuum + desiccant + humidity card",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "test_requirement",
+   "value": "flying probe 100%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "outline_tolerance",
+   "value": "+/-0.10 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P26_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

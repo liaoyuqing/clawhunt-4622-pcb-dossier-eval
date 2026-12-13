@@ -1,0 +1,346 @@
+{
+  "pack_id": "P16",
+  "title": "Northwind Labs - battery management board 试产资料包",
+  "customer": "Northwind Labs",
+  "project": "BMS-2205",
+  "rev": "D",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P16_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P16_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P16_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P16_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P16_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P16_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P16_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "D": "surface_finish"
+  },
+  "items": [
+    {
+      "id": "P16-01",
+      "item": "surface_finish",
+      "label": "表面处理",
+      "value": "unresolved: unresolved vs OSP",
+      "status": "needs_review",
+      "difficulty": [
+        "D"
+      ],
+      "note": "两处说法互相矛盾且无先后次序，必须标 needs_review 交人工确认",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "Surface finish: ENIG (1 u\" Au)",
+          "role": "secondary"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Finish: OSP",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-02",
+      "item": "impedance",
+      "label": "阻抗控制",
+      "value": "single-ended 50 ohm +/-10%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Impedance: single-ended 50 ohm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 2 个 TEXT 实体（图层 NOTES，插入点 120.0,188.0）",
+          "quote": "Controlled impedance single-ended 50 ohm +/-10%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-03",
+      "item": "panelization",
+      "label": "拼板方式",
+      "value": "2 up routed",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Panel: 2 up routed",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 3 个 TEXT 实体（图层 NOTES，插入点 120.0,176.0）",
+          "quote": "Panelization 2 up routed",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-04",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "7 working days",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Lead time: 7 working days",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 4 个 TEXT 实体（图层 NOTES，插入点 120.0,164.0）",
+          "quote": "Delivery 7 working days after PO",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-05",
+      "item": "packaging",
+      "label": "包装方式",
+      "value": "vacuum + desiccant + humidity card",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Packaging: vacuum + desiccant + humidity card",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 5 个 TEXT 实体（图层 NOTES，插入点 120.0,152.0）",
+          "quote": "Packing vacuum + desiccant + humidity card",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-06",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "blind/buried vias",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Special process: blind/buried vias",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 6 个 TEXT 实体（图层 NOTES，插入点 120.0,140.0）",
+          "quote": "Requires blind/buried vias",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-07",
+      "item": "test_requirement",
+      "label": "测试要求",
+      "value": "fixture test 100%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Electrical test: fixture test 100%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 7 个 TEXT 实体（图层 NOTES，插入点 120.0,128.0）",
+          "quote": "Test requirement fixture test 100%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-08",
+      "item": "outline_tolerance",
+      "label": "外形公差",
+      "value": "+/-0.10 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Outline tolerance: +/-0.10 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 8 个 TEXT 实体（图层 NOTES，插入点 120.0,116.0）",
+          "quote": "Profile tolerance +/-0.10 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-09",
+      "item": "solder_mask_bridge",
+      "label": "阻焊桥宽",
+      "value": ">= 5 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Solder mask bridge: >= 5 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 9 个 TEXT 实体（图层 NOTES，插入点 120.0,104.0）",
+          "quote": "Mask dam >= 5 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P16-10",
+      "item": "via_fill",
+      "label": "过孔处理",
+      "value": "via-in-pad filled + capped",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P16_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Via treatment: via-in-pad filled + capped",
+          "role": "authoritative"
+        },
+        {
+          "file": "P16_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 10 个 TEXT 实体（图层 NOTES，插入点 120.0,92.0）",
+          "quote": "Vias via-in-pad filled + capped",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "item": "surface_finish",
+      "a": {
+        "file": "P16_spec.pdf",
+        "value": "ENIG (1 u\" Au)"
+      },
+      "b": {
+        "file": "P16_drawing.dxf",
+        "value": "OSP"
+      },
+      "desc": "规格书 PDF 与 CAD 图纸对同一项给出不同取值，资料里没有第三方判定谁更新"
+    }
+  ],
+  "missing_items": [],
+  "handwriting": {
+    "file": "P16_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "PLEASE CONFIRM SURFACE FINISH\nWE SEE TWO DIFFERENT VALUES",
+    "seed": 1015,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "PLEASE CONFIRM SURFACE FINISH",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 1008
+      },
+      {
+        "line": 2,
+        "text": "WE SEE TWO DIFFERENT VALUES",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 933
+      }
+    ],
+    "size": [
+      1098,
+      348
+    ],
+    "sha256": "570cb01fa0ba17d1acab81942979b8b4796117da423a3c002b1309df24f0314b"
+  },
+  "counts": {
+    "items": 10,
+    "sources": 20,
+    "confirmed": 9,
+    "needs_review": 1
+  }
+}

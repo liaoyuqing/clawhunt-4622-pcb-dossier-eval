@@ -1,0 +1,432 @@
+{
+  "pack_id": "P04",
+  "title": "Northwind Labs - power distribution board 试产资料包",
+  "customer": "Northwind Labs",
+  "project": "PWR-2121",
+  "rev": "D",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P04_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P04_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P04_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P04_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P04_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P04_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P04_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "C": "test_requirement"
+  },
+  "items": [
+    {
+      "id": "P04-01",
+      "item": "base_material",
+      "label": "板材",
+      "value": "FR-4",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "BASE MATERIAL: FR-4",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "Material: FR-4",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-02",
+      "item": "layer_count",
+      "label": "层数",
+      "value": "6",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Layer count: 6 layers",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 2 条，以 \"- \" 开头）",
+          "quote": "Stack-up: six layers",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-03",
+      "item": "board_thickness",
+      "label": "板厚",
+      "value": "1.6 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Board thickness: 1.6 mm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 3 条，以 \"- \" 开头）",
+          "quote": "Thickness 1.6 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-04",
+      "item": "min_drill",
+      "label": "最小孔径",
+      "value": "0.20 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Min. drill: 0.20 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 4 条，以 \"- \" 开头）",
+          "quote": "Smallest drill 0.20 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-05",
+      "item": "impedance",
+      "label": "阻抗控制",
+      "value": "single-ended 50 ohm +/-10%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Impedance: single-ended 50 ohm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 5 条，以 \"- \" 开头）",
+          "quote": "Controlled impedance single-ended 50 ohm +/-10%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-06",
+      "item": "panelization",
+      "label": "拼板方式",
+      "value": "2 up routed",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Panel: 2 up routed",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 6 条，以 \"- \" 开头）",
+          "quote": "Panelization 2 up routed",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-07",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "7 working days",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Lead time: 7 working days",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 7 条，以 \"- \" 开头）",
+          "quote": "Delivery 7 working days after PO",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-08",
+      "item": "packaging",
+      "label": "包装方式",
+      "value": "vacuum + desiccant + humidity card",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Packaging: vacuum + desiccant + humidity card",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 8 条，以 \"- \" 开头）",
+          "quote": "Packing vacuum + desiccant + humidity card",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-09",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "blind/buried vias",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Special process: blind/buried vias",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 9 条，以 \"- \" 开头）",
+          "quote": "Requires blind/buried vias",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-10",
+      "item": "test_requirement",
+      "label": "测试要求",
+      "value": "fixture test 100%",
+      "status": "confirmed",
+      "difficulty": [
+        "C"
+      ],
+      "note": "图纸与规格书写 no electrical test (sample only)，客户第二封邮件改为 fixture test 100%，以邮件为准",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Electrical test: no electrical test (sample only)",
+          "role": "superseded",
+          "superseded_value": "no electrical test (sample only)"
+        },
+        {
+          "file": "P04_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Test requirement no electrical test (sample only)",
+          "role": "superseded",
+          "superseded_value": "no electrical test (sample only)"
+        },
+        {
+          "file": "P04_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 1 行（x=66,y=830）",
+          "quote": "Electrical test: no electrical test (sample only)",
+          "role": "superseded",
+          "superseded_value": "no electrical test (sample only)"
+        },
+        {
+          "file": "P04_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "e-test fixture test 100%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_note_handwritten.png",
+          "kind": "note",
+          "loc": "手写注释 PNG 1070x346 第 1 行（y=88-137）",
+          "quote": "USE FIXTURE TEST 100%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-11",
+      "item": "outline_tolerance",
+      "label": "外形公差",
+      "value": "+/-0.10 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 11 行（y=454pt）",
+          "quote": "Outline tolerance: +/-0.10 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 10 条，以 \"- \" 开头）",
+          "quote": "Profile tolerance +/-0.10 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-12",
+      "item": "solder_mask_bridge",
+      "label": "阻焊桥宽",
+      "value": ">= 5 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 12 行（y=427pt）",
+          "quote": "Solder mask bridge: >= 5 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 11 条，以 \"- \" 开头）",
+          "quote": "Mask dam >= 5 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P04-13",
+      "item": "via_fill",
+      "label": "过孔处理",
+      "value": "via-in-pad filled + capped",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P04_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 13 行（y=401pt）",
+          "quote": "Via treatment: via-in-pad filled + capped",
+          "role": "authoritative"
+        },
+        {
+          "file": "P04_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 12 条，以 \"- \" 开头）",
+          "quote": "Vias via-in-pad filled + capped",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "missing_items": [],
+  "handwriting": {
+    "file": "P04_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "USE FIXTURE TEST 100%\nSEE MAIL 2 - DRAWING IS STALE",
+    "seed": 1003,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "USE FIXTURE TEST 100%",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 741
+      },
+      {
+        "line": 2,
+        "text": "SEE MAIL 2 - DRAWING IS STALE",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 986
+      }
+    ],
+    "size": [
+      1070,
+      346
+    ],
+    "sha256": "1225774614331bf16e61a8105caa46261fe05b4e8cd72aea368b6d83b10ac3af"
+  },
+  "counts": {
+    "items": 13,
+    "sources": 29,
+    "confirmed": 13,
+    "needs_review": 0
+  }
+}

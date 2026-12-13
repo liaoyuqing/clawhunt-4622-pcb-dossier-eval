@@ -1,0 +1,281 @@
+{
+  "packs": [
+    {
+      "pack_id": "P01",
+      "items": 10,
+      "sources": 25,
+      "difficulties": {
+        "A": "layer_count",
+        "E": "lead_time"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P02",
+      "items": 11,
+      "sources": 29,
+      "difficulties": {
+        "A": "min_trace_width"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P03",
+      "items": 12,
+      "sources": 26,
+      "difficulties": {
+        "B": "min_trace_width"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P04",
+      "items": 13,
+      "sources": 29,
+      "difficulties": {
+        "C": "test_requirement"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P05",
+      "items": 14,
+      "sources": 33,
+      "difficulties": {
+        "A": "board_thickness",
+        "E": "special_process"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P06",
+      "items": 10,
+      "sources": 22,
+      "difficulties": {
+        "B": "mask_color"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P07",
+      "items": 11,
+      "sources": 25,
+      "difficulties": {
+        "C": "surface_finish"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P08",
+      "items": 12,
+      "sources": 24,
+      "difficulties": {
+        "D": "panelization"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P09",
+      "items": 13,
+      "sources": 33,
+      "difficulties": {
+        "A": "layer_count"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P10",
+      "items": 14,
+      "sources": 28,
+      "difficulties": {
+        "B": "min_trace_width",
+        "E": "solder_mask_bridge"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P11",
+      "items": 10,
+      "sources": 23,
+      "difficulties": {
+        "C": "copper_thickness"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P12",
+      "items": 11,
+      "sources": 22,
+      "difficulties": {
+        "D": "copper_thickness"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P13",
+      "items": 12,
+      "sources": 31,
+      "difficulties": {
+        "A": "board_thickness"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P14",
+      "items": 13,
+      "sources": 28,
+      "difficulties": {
+        "B": "legend_color"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P15",
+      "items": 14,
+      "sources": 31,
+      "difficulties": {
+        "C": "impedance"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P16",
+      "items": 10,
+      "sources": 20,
+      "difficulties": {
+        "D": "surface_finish"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P17",
+      "items": 11,
+      "sources": 20,
+      "difficulties": {
+        "E": "outline_tolerance"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P18",
+      "items": 12,
+      "sources": 31,
+      "difficulties": {
+        "A": "min_trace_width"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P19",
+      "items": 13,
+      "sources": 28,
+      "difficulties": {
+        "B": "copper_thickness"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P20",
+      "items": 14,
+      "sources": 31,
+      "difficulties": {
+        "C": "lead_time"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P21",
+      "items": 10,
+      "sources": 20,
+      "difficulties": {
+        "D": "via_fill"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P22",
+      "items": 11,
+      "sources": 27,
+      "difficulties": {
+        "A": "mask_color",
+        "E": "lead_time"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P23",
+      "items": 12,
+      "sources": 26,
+      "difficulties": {
+        "B": "board_thickness"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P24",
+      "items": 13,
+      "sources": 29,
+      "difficulties": {
+        "C": "min_trace_width"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P25",
+      "items": 14,
+      "sources": 28,
+      "difficulties": {
+        "D": "impedance"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P26",
+      "items": 10,
+      "sources": 25,
+      "difficulties": {
+        "A": "min_trace_width",
+        "E": "special_process"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P27",
+      "items": 11,
+      "sources": 24,
+      "difficulties": {
+        "B": "mask_color"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P28",
+      "items": 12,
+      "sources": 27,
+      "difficulties": {
+        "C": "test_requirement"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P29",
+      "items": 13,
+      "sources": 26,
+      "difficulties": {
+        "D": "panelization"
+      },
+      "files": 7
+    },
+    {
+      "pack_id": "P30",
+      "items": 14,
+      "sources": 26,
+      "difficulties": {
+        "D": "surface_finish",
+        "E": "outline_tolerance"
+      },
+      "files": 7
+    }
+  ],
+  "packs_total": 30
+}

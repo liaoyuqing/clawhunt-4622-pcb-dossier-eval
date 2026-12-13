@@ -1,0 +1,397 @@
+{
+  "pack_id": "P22",
+  "title": "Sandpiper Avionics - sensor interface board 试产资料包",
+  "customer": "Sandpiper Avionics",
+  "project": "SNS-2247",
+  "rev": "D",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P22_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P22_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P22_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P22_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P22_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P22_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P22_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "A": "mask_color",
+    "E": "lead_time"
+  },
+  "items": [
+    {
+      "id": "P22-01",
+      "item": "base_material",
+      "label": "板材",
+      "value": "aluminum 1.0 W/mK",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "BASE MATERIAL: aluminum 1.0 W/mK",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 1 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1600）",
+          "quote": "Material: aluminum 1.0 W/mK",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-02",
+      "item": "layer_count",
+      "label": "层数",
+      "value": "2",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Layer count: 2 layers",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 2 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1540）",
+          "quote": "Stack-up: two layers",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-03",
+      "item": "board_thickness",
+      "label": "板厚",
+      "value": "1.0 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Board thickness: 1.0 mm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 3 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1480）",
+          "quote": "Thickness 1.0 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-04",
+      "item": "copper_thickness",
+      "label": "铜厚",
+      "value": "2 oz",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Copper weight: 2 oz",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 4 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1420）",
+          "quote": "Outer copper 2 oz",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-05",
+      "item": "mask_color",
+      "label": "阻焊颜色",
+      "value": "green",
+      "status": "confirmed",
+      "difficulty": [
+        "A"
+      ],
+      "note": "同一要求在本资料包的 8 处以上位置以不同写法出现，取值一致",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Solder mask: green",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Mask colour green",
+          "role": "secondary"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 5 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1360）",
+          "quote": "Solder mask colour green both sides",
+          "role": "secondary"
+        },
+        {
+          "file": "P22_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 1 行（x=66,y=830）",
+          "quote": "mask green",
+          "role": "secondary"
+        },
+        {
+          "file": "P22_sheet.png",
+          "kind": "png",
+          "loc": "图纸 PNG 1240x1754 NOTES 第 2 行（x=66,y=860）",
+          "quote": "Solder mask: green",
+          "role": "secondary"
+        },
+        {
+          "file": "P22_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "Mask colour green",
+          "role": "secondary"
+        },
+        {
+          "file": "P22_mail_02.eml",
+          "kind": "eml2",
+          "loc": "邮件 2 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "Solder mask colour green both sides",
+          "role": "secondary"
+        },
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf2",
+          "loc": "PDF 第 2 页 NOTES 第 1 条（y=686pt）",
+          "quote": "mask green",
+          "role": "secondary"
+        },
+        {
+          "file": "P22_note_handwritten.png",
+          "kind": "note",
+          "loc": "手写注释 PNG 846x342 第 1 行（y=88-137）",
+          "quote": "MASK COLOR GREEN OK",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-06",
+      "item": "lead_time",
+      "label": "交期",
+      "value": "not mentioned",
+      "status": "needs_review",
+      "difficulty": [
+        "E"
+      ],
+      "note": "六种来源全文检索均未提及该项，须标 needs_review 并注明缺失",
+      "sources": []
+    },
+    {
+      "id": "P22-07",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "castellated holes",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Special process: castellated holes",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 6 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1300）",
+          "quote": "Requires castellated holes",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-08",
+      "item": "test_requirement",
+      "label": "测试要求",
+      "value": "fixture test 100%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Electrical test: fixture test 100%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 7 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1240）",
+          "quote": "Test requirement fixture test 100%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-09",
+      "item": "outline_tolerance",
+      "label": "外形公差",
+      "value": "+/-0.10 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Outline tolerance: +/-0.10 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 8 个 TEXT 记录（图层 Top Overlay，X=3300 Y=1180）",
+          "quote": "Profile tolerance +/-0.10 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-10",
+      "item": "solder_mask_bridge",
+      "label": "阻焊桥宽",
+      "value": ">= 5 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Solder mask bridge: >= 5 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 9 个 TEXT 记录（图层 Top Overlay，X=4200 Y=1120）",
+          "quote": "Mask dam >= 5 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P22-11",
+      "item": "via_fill",
+      "label": "过孔处理",
+      "value": "via-in-pad filled + capped",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P22_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Via treatment: via-in-pad filled + capped",
+          "role": "authoritative"
+        },
+        {
+          "file": "P22_board.PcbDoc",
+          "kind": "pcb",
+          "loc": "PcbDoc ASCII |RECORD=Text 第 10 个 TEXT 记录（图层 Top Overlay，X=2400 Y=1060）",
+          "quote": "Vias via-in-pad filled + capped",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "missing_items": [
+    "lead_time"
+  ],
+  "handwriting": {
+    "file": "P22_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "MASK COLOR GREEN OK\nCONFIRMED BY CUSTOMER",
+    "seed": 1021,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "MASK COLOR GREEN OK",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 676
+      },
+      {
+        "line": 2,
+        "text": "CONFIRMED BY CUSTOMER",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 753
+      }
+    ],
+    "size": [
+      846,
+      342
+    ],
+    "sha256": "db02b52bb68ea412a9b726fa808575f2a966e34cd14545747b68dae6b605cdfe"
+  },
+  "counts": {
+    "items": 11,
+    "sources": 27,
+    "confirmed": 10,
+    "needs_review": 1
+  }
+}

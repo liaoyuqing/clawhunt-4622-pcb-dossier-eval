@@ -1,0 +1,149 @@
+{
+ "pack_id": "P30",
+ "items": [
+  {
+   "item": "board_thickness",
+   "value": "1.0 mm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "copper_thickness",
+   "value": "1 oz outer / 0.5 oz inner",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "surface_finish",
+   "value": "immersion tin",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "mask_color",
+   "value": "green",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "legend_color",
+   "value": "black",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_width",
+   "value": "4 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_spacing",
+   "value": "6 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "min_drill",
+   "value": "0.25 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "impedance",
+   "value": "differential 90 ohm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "panelization",
+   "value": "4 up V-cut",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  },
+  {
+   "item": "lead_time",
+   "value": "10 working days",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 13"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "vacuum + desiccant + humidity card",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 14"
+    }
+   ]
+  },
+  {
+   "item": "special_process",
+   "value": "castellated holes",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P30_spec.pdf",
+     "loc": "line 15"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

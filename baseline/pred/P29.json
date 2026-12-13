@@ -1,0 +1,149 @@
+{
+ "pack_id": "P29",
+ "items": [
+  {
+   "item": "base_material",
+   "value": "FR-4 high Tg 170",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "layer_count",
+   "value": "8 layers",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "board_thickness",
+   "value": "2.0 mm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "copper_thickness",
+   "value": "1 oz",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "surface_finish",
+   "value": "OSP",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "mask_color",
+   "value": "green",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "panelization",
+   "value": "2 up V-cut",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "bulk carton, 25 pcs/stack",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "special_process",
+   "value": "carbon ink",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "test_requirement",
+   "value": "flying probe 100%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  },
+  {
+   "item": "outline_tolerance",
+   "value": "+/-0.15 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 13"
+    }
+   ]
+  },
+  {
+   "item": "solder_mask_bridge",
+   "value": ">= 4 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 14"
+    }
+   ]
+  },
+  {
+   "item": "via_fill",
+   "value": "open vias",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P29_spec.pdf",
+     "loc": "line 15"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

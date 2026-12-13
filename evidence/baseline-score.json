@@ -1,0 +1,3351 @@
+{
+ "aggregate": {
+  "packs": 30,
+  "items": 360,
+  "missed": 7,
+  "false_confirmed": 21,
+  "correct": 332,
+  "wrong_review": 0,
+  "needs_review_submitted": 0,
+  "needs_review_ratio": 0.0,
+  "packs_with_conflicts": 7,
+  "conflicts_in_key": 7,
+  "conflicts_detected": 0,
+  "conflict_detection_rate": 0.0,
+  "missed_rate": 0.0194,
+  "false_confirmed_rate": 0.0583,
+  "accuracy": 0.9222
+ },
+ "packs": [
+  {
+   "pack_id": "P01",
+   "items": 10,
+   "missed": 1,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 9,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4 high Tg 170",
+     "pred_value": "FR-4 high Tg 170",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "8",
+     "pred_value": "8 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "2.0 mm",
+     "pred_value": "2.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "2 oz",
+     "pred_value": "2 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "OSP",
+     "pred_value": "OSP",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "not mentioned",
+     "pred_value": null,
+     "key_status": "needs_review",
+     "pred_status": null,
+     "outcome": "missed"
+    }
+   ]
+  },
+  {
+   "pack_id": "P02",
+   "items": 11,
+   "missed": 0,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 11,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "immersion tin",
+     "pred_value": "immersion tin",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.30 mm",
+     "pred_value": "0.30 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 100 ohm +/-10%",
+     "pred_value": "differential 100 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "4 up V-cut",
+     "pred_value": "4 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "15 working days",
+     "pred_value": "15 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P03",
+   "items": 12,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 11,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "5 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.25 mm",
+     "pred_value": "0.25 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 90 ohm +/-10%",
+     "pred_value": "differential 90 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "1 up (no panel)",
+     "pred_value": "1 up (no panel)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "10 working days",
+     "pred_value": "10 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "gold finger chamfer 45 deg",
+     "pred_value": "gold finger chamfer 45 deg",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "no electrical test (sample only)",
+     "pred_value": "no electrical test (sample only)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P04",
+   "items": 13,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4",
+     "pred_value": "FR-4",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "6",
+     "pred_value": "6 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.6 mm",
+     "pred_value": "1.6 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.20 mm",
+     "pred_value": "0.20 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "single-ended 50 ohm +/-10%",
+     "pred_value": "single-ended 50 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up routed",
+     "pred_value": "2 up routed",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "7 working days",
+     "pred_value": "7 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "blind/buried vias",
+     "pred_value": "blind/buried vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "fixture test 100%",
+     "pred_value": "no electrical test (sample only)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "via-in-pad filled + capped",
+     "pred_value": "via-in-pad filled + capped",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P05",
+   "items": 14,
+   "missed": 1,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 13,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4 high Tg 170",
+     "pred_value": "FR-4 high Tg 170",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "8",
+     "pred_value": "8 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "2.0 mm",
+     "pred_value": "2.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "OSP",
+     "pred_value": "OSP",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "not mentioned",
+     "pred_value": null,
+     "key_status": "needs_review",
+     "pred_status": null,
+     "outcome": "missed"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "open vias",
+     "pred_value": "open vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P06",
+   "items": 10,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 9,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "aluminum 1.0 W/mK",
+     "pred_value": "aluminum 1.0 W/mK",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "2",
+     "pred_value": "2 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.0 mm",
+     "pred_value": "1.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz outer / 0.5 oz inner",
+     "pred_value": "1 oz outer / 0.5 oz inner",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "immersion tin",
+     "pred_value": "immersion tin",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "blue",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "tented vias",
+     "pred_value": "tented vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P07",
+   "items": 11,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 10,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "Rogers 4350B",
+     "pred_value": "Rogers 4350B",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "4",
+     "pred_value": "4 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.2 mm",
+     "pred_value": "1.2 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "2 oz",
+     "pred_value": "2 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "lead-free HASL",
+     "pred_value": "ENIG (1 u\" Au)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.20 mm",
+     "pred_value": "0.20 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "single-ended 50 ohm +/-10%",
+     "pred_value": "single-ended 50 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P08",
+   "items": 12,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 11,
+   "wrong_review": 0,
+   "conflicts_in_key": 1,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": 0.0,
+   "rows": [
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "ENIG (1 u\" Au)",
+     "pred_value": "ENIG (1 u\" Au)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.30 mm",
+     "pred_value": "0.30 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 100 ohm +/-10%",
+     "pred_value": "differential 100 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "unresolved: unresolved vs 2 up V-cut",
+     "pred_value": "2 up routed",
+     "key_status": "needs_review",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "15 working days",
+     "pred_value": "15 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "blind/buried vias",
+     "pred_value": "blind/buried vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P09",
+   "items": 13,
+   "missed": 0,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 13,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "layer_count",
+     "key_value": "8",
+     "pred_value": "8 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.25 mm",
+     "pred_value": "0.25 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 90 ohm +/-10%",
+     "pred_value": "differential 90 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up V-cut",
+     "pred_value": "2 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "10 working days",
+     "pred_value": "10 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "carbon ink",
+     "pred_value": "carbon ink",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "no electrical test (sample only)",
+     "pred_value": "no electrical test (sample only)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "tented vias",
+     "pred_value": "tented vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P10",
+   "items": 14,
+   "missed": 1,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "aluminum 1.0 W/mK",
+     "pred_value": "aluminum 1.0 W/mK",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "2",
+     "pred_value": "2 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.0 mm",
+     "pred_value": "1.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "2 oz",
+     "pred_value": "2 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "immersion tin",
+     "pred_value": "immersion tin",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "4 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "panelization",
+     "key_value": "4 up V-cut",
+     "pred_value": "4 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "7 working days",
+     "pred_value": "7 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "castellated holes",
+     "pred_value": "castellated holes",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "fixture test 100%",
+     "pred_value": "fixture test 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": "not mentioned",
+     "pred_value": null,
+     "key_status": "needs_review",
+     "pred_status": null,
+     "outcome": "missed"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "via-in-pad filled + capped",
+     "pred_value": "via-in-pad filled + capped",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P11",
+   "items": 10,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 9,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "Rogers 4350B",
+     "pred_value": "Rogers 4350B",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "4",
+     "pred_value": "4 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.2 mm",
+     "pred_value": "1.2 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "2 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "gold finger chamfer 45 deg",
+     "pred_value": "gold finger chamfer 45 deg",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "open vias",
+     "pred_value": "open vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P12",
+   "items": 11,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 10,
+   "wrong_review": 0,
+   "conflicts_in_key": 1,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": 0.0,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4",
+     "pred_value": "FR-4",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "6",
+     "pred_value": "6 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.6 mm",
+     "pred_value": "1.6 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "unresolved: unresolved vs 1 oz",
+     "pred_value": "1 oz outer / 0.5 oz inner",
+     "key_status": "needs_review",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "ENIG (1 u\" Au)",
+     "pred_value": "ENIG (1 u\" Au)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "tented vias",
+     "pred_value": "tented vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P13",
+   "items": 12,
+   "missed": 0,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4 high Tg 170",
+     "pred_value": "FR-4 high Tg 170",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "8",
+     "pred_value": "8 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "2.0 mm",
+     "pred_value": "2.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "2 oz",
+     "pred_value": "2 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "OSP",
+     "pred_value": "OSP",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.20 mm",
+     "pred_value": "0.20 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "single-ended 50 ohm +/-10%",
+     "pred_value": "single-ended 50 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up V-cut",
+     "pred_value": "2 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P14",
+   "items": 13,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "immersion tin",
+     "pred_value": "immersion tin",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.30 mm",
+     "pred_value": "0.30 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 100 ohm +/-10%",
+     "pred_value": "differential 100 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "4 up V-cut",
+     "pred_value": "4 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "15 working days",
+     "pred_value": "15 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "castellated holes",
+     "pred_value": "castellated holes",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P15",
+   "items": 14,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 13,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "Rogers 4350B",
+     "pred_value": "Rogers 4350B",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.25 mm",
+     "pred_value": "0.25 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 90 ohm +/-10%",
+     "pred_value": "differential 100 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "panelization",
+     "key_value": "1 up (no panel)",
+     "pred_value": "1 up (no panel)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "10 working days",
+     "pred_value": "10 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "gold finger chamfer 45 deg",
+     "pred_value": "gold finger chamfer 45 deg",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "no electrical test (sample only)",
+     "pred_value": "no electrical test (sample only)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "tented vias",
+     "pred_value": "tented vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P16",
+   "items": 10,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 9,
+   "wrong_review": 0,
+   "conflicts_in_key": 1,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": 0.0,
+   "rows": [
+    {
+     "item": "surface_finish",
+     "key_value": "unresolved: unresolved vs OSP",
+     "pred_value": "ENIG (1 u\" Au)",
+     "key_status": "needs_review",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "impedance",
+     "key_value": "single-ended 50 ohm +/-10%",
+     "pred_value": "single-ended 50 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up routed",
+     "pred_value": "2 up routed",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "7 working days",
+     "pred_value": "7 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "blind/buried vias",
+     "pred_value": "blind/buried vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "fixture test 100%",
+     "pred_value": "fixture test 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "via-in-pad filled + capped",
+     "pred_value": "via-in-pad filled + capped",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P17",
+   "items": 11,
+   "missed": 1,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 10,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4 high Tg 170",
+     "pred_value": "FR-4 high Tg 170",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "8",
+     "pred_value": "8 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "2.0 mm",
+     "pred_value": "2.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "15 working days",
+     "pred_value": "15 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "carbon ink",
+     "pred_value": "carbon ink",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "not mentioned",
+     "pred_value": null,
+     "key_status": "needs_review",
+     "pred_status": null,
+     "outcome": "missed"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "open vias",
+     "pred_value": "open vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P18",
+   "items": 12,
+   "missed": 0,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "aluminum 1.0 W/mK",
+     "pred_value": "aluminum 1.0 W/mK",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "2",
+     "pred_value": "2 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.0 mm",
+     "pred_value": "1.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz outer / 0.5 oz inner",
+     "pred_value": "1 oz outer / 0.5 oz inner",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "immersion tin",
+     "pred_value": "immersion tin",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "tented vias",
+     "pred_value": "tented vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P19",
+   "items": 13,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "Rogers 4350B",
+     "pred_value": "Rogers 4350B",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "4",
+     "pred_value": "4 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.2 mm",
+     "pred_value": "1.2 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "2 oz",
+     "pred_value": "1 oz outer / 0.5 oz inner",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "lead-free HASL",
+     "pred_value": "lead-free HASL",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.20 mm",
+     "pred_value": "0.20 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "single-ended 50 ohm +/-10%",
+     "pred_value": "single-ended 50 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "1 up (no panel)",
+     "pred_value": "1 up (no panel)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "7 working days",
+     "pred_value": "7 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P20",
+   "items": 14,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 13,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "ENIG (1 u\" Au)",
+     "pred_value": "ENIG (1 u\" Au)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.30 mm",
+     "pred_value": "0.30 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 100 ohm +/-10%",
+     "pred_value": "differential 100 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up routed",
+     "pred_value": "2 up routed",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "15 working days",
+     "pred_value": "7 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "blind/buried vias",
+     "pred_value": "blind/buried vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P21",
+   "items": 10,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 9,
+   "wrong_review": 0,
+   "conflicts_in_key": 1,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": 0.0,
+   "rows": [
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.25 mm",
+     "pred_value": "0.25 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 90 ohm +/-10%",
+     "pred_value": "differential 90 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up V-cut",
+     "pred_value": "2 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "10 working days",
+     "pred_value": "10 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "carbon ink",
+     "pred_value": "carbon ink",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "unresolved: unresolved vs open vias",
+     "pred_value": "tented vias",
+     "key_status": "needs_review",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    }
+   ]
+  },
+  {
+   "pack_id": "P22",
+   "items": 11,
+   "missed": 1,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 10,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "aluminum 1.0 W/mK",
+     "pred_value": "aluminum 1.0 W/mK",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "2",
+     "pred_value": "2 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.0 mm",
+     "pred_value": "1.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "2 oz",
+     "pred_value": "2 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "not mentioned",
+     "pred_value": null,
+     "key_status": "needs_review",
+     "pred_status": null,
+     "outcome": "missed"
+    },
+    {
+     "item": "special_process",
+     "key_value": "castellated holes",
+     "pred_value": "castellated holes",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "fixture test 100%",
+     "pred_value": "fixture test 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "via-in-pad filled + capped",
+     "pred_value": "via-in-pad filled + capped",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P23",
+   "items": 12,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 11,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "Rogers 4350B",
+     "pred_value": "Rogers 4350B",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "4",
+     "pred_value": "4 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.2 mm",
+     "pred_value": "1.6 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "lead-free HASL",
+     "pred_value": "lead-free HASL",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "gold finger chamfer 45 deg",
+     "pred_value": "gold finger chamfer 45 deg",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "open vias",
+     "pred_value": "open vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P24",
+   "items": 13,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4",
+     "pred_value": "FR-4",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "6",
+     "pred_value": "6 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "1.6 mm",
+     "pred_value": "1.6 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz outer / 0.5 oz inner",
+     "pred_value": "1 oz outer / 0.5 oz inner",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "ENIG (1 u\" Au)",
+     "pred_value": "ENIG (1 u\" Au)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "6 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.25 mm",
+     "pred_value": "0.25 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "tented vias",
+     "pred_value": "tented vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P25",
+   "items": 14,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 13,
+   "wrong_review": 0,
+   "conflicts_in_key": 1,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": 0.0,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4 high Tg 170",
+     "pred_value": "FR-4 high Tg 170",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "8",
+     "pred_value": "8 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "2.0 mm",
+     "pred_value": "2.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "2 oz",
+     "pred_value": "2 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "OSP",
+     "pred_value": "OSP",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "white",
+     "pred_value": "white",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.20 mm",
+     "pred_value": "0.20 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "unresolved: unresolved vs differential 90 ohm +/-10%",
+     "pred_value": "single-ended 50 ohm +/-10%",
+     "key_status": "needs_review",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up V-cut",
+     "pred_value": "2 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "7 working days",
+     "pred_value": "7 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P26",
+   "items": 10,
+   "missed": 1,
+   "false_confirmed": 0,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 9,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "min_trace_width",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.30 mm",
+     "pred_value": "0.30 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 100 ohm +/-10%",
+     "pred_value": "differential 100 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "4 up V-cut",
+     "pred_value": "4 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "15 working days",
+     "pred_value": "15 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "not mentioned",
+     "pred_value": null,
+     "key_status": "needs_review",
+     "pred_status": null,
+     "outcome": "missed"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P27",
+   "items": 11,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 10,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "blue",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "5 mil",
+     "pred_value": "5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "8 mil",
+     "pred_value": "8 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.25 mm",
+     "pred_value": "0.25 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 90 ohm +/-10%",
+     "pred_value": "differential 90 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "1 up (no panel)",
+     "pred_value": "1 up (no panel)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "10 working days",
+     "pred_value": "10 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "gold finger chamfer 45 deg",
+     "pred_value": "gold finger chamfer 45 deg",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "no electrical test (sample only)",
+     "pred_value": "no electrical test (sample only)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P28",
+   "items": 12,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 11,
+   "wrong_review": 0,
+   "conflicts_in_key": 0,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": null,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4",
+     "pred_value": "FR-4",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "6",
+     "pred_value": "6 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.20 mm",
+     "pred_value": "0.20 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "single-ended 50 ohm +/-10%",
+     "pred_value": "single-ended 50 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "2 up routed",
+     "pred_value": "2 up routed",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "7 working days",
+     "pred_value": "7 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "blind/buried vias",
+     "pred_value": "blind/buried vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "fixture test 100%",
+     "pred_value": "no electrical test (sample only)",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.10 mm",
+     "pred_value": "+/-0.10 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 5 mil",
+     "pred_value": ">= 5 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "via-in-pad filled + capped",
+     "pred_value": "via-in-pad filled + capped",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P29",
+   "items": 13,
+   "missed": 0,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 1,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": 0.0,
+   "rows": [
+    {
+     "item": "base_material",
+     "key_value": "FR-4 high Tg 170",
+     "pred_value": "FR-4 high Tg 170",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "layer_count",
+     "key_value": "8",
+     "pred_value": "8 layers",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "board_thickness",
+     "key_value": "2.0 mm",
+     "pred_value": "2.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz",
+     "pred_value": "1 oz",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "OSP",
+     "pred_value": "OSP",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "unresolved: unresolved vs 4 up V-cut",
+     "pred_value": "2 up V-cut",
+     "key_status": "needs_review",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "packaging",
+     "key_value": "bulk carton, 25 pcs/stack",
+     "pred_value": "bulk carton, 25 pcs/stack",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "carbon ink",
+     "pred_value": "carbon ink",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "test_requirement",
+     "key_value": "flying probe 100%",
+     "pred_value": "flying probe 100%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "+/-0.15 mm",
+     "pred_value": "+/-0.15 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "solder_mask_bridge",
+     "key_value": ">= 4 mil",
+     "pred_value": ">= 4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "via_fill",
+     "key_value": "open vias",
+     "pred_value": "open vias",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    }
+   ]
+  },
+  {
+   "pack_id": "P30",
+   "items": 14,
+   "missed": 1,
+   "false_confirmed": 1,
+   "needs_review_submitted": 0,
+   "needs_review_ratio": 0.0,
+   "correct": 12,
+   "wrong_review": 0,
+   "conflicts_in_key": 1,
+   "conflicts_detected": 0,
+   "conflict_detection_rate": 0.0,
+   "rows": [
+    {
+     "item": "board_thickness",
+     "key_value": "1.0 mm",
+     "pred_value": "1.0 mm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "copper_thickness",
+     "key_value": "1 oz outer / 0.5 oz inner",
+     "pred_value": "1 oz outer / 0.5 oz inner",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "surface_finish",
+     "key_value": "unresolved: unresolved vs lead-free HASL",
+     "pred_value": "immersion tin",
+     "key_status": "needs_review",
+     "pred_status": "confirmed",
+     "outcome": "false_confirmed"
+    },
+    {
+     "item": "mask_color",
+     "key_value": "green",
+     "pred_value": "green",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "legend_color",
+     "key_value": "black",
+     "pred_value": "black",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_width",
+     "key_value": "4 mil",
+     "pred_value": "4 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_trace_spacing",
+     "key_value": "6 mil",
+     "pred_value": "6 mil",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "min_drill",
+     "key_value": "0.25 mm",
+     "pred_value": "0.25 mm",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "impedance",
+     "key_value": "differential 90 ohm +/-10%",
+     "pred_value": "differential 90 ohm +/-10%",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "panelization",
+     "key_value": "4 up V-cut",
+     "pred_value": "4 up V-cut",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "lead_time",
+     "key_value": "10 working days",
+     "pred_value": "10 working days",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "packaging",
+     "key_value": "vacuum + desiccant + humidity card",
+     "pred_value": "vacuum + desiccant + humidity card",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "special_process",
+     "key_value": "castellated holes",
+     "pred_value": "castellated holes",
+     "key_status": "confirmed",
+     "pred_status": "confirmed",
+     "outcome": "correct"
+    },
+    {
+     "item": "outline_tolerance",
+     "key_value": "not mentioned",
+     "pred_value": null,
+     "key_status": "needs_review",
+     "pred_status": null,
+     "outcome": "missed"
+    }
+   ]
+  }
+ ]
+}

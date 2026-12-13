@@ -1,0 +1,149 @@
+{
+ "pack_id": "P04",
+ "items": [
+  {
+   "item": "base_material",
+   "value": "FR-4",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "layer_count",
+   "value": "6 layers",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "board_thickness",
+   "value": "1.6 mm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "min_drill",
+   "value": "0.20 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "impedance",
+   "value": "single-ended 50 ohm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "panelization",
+   "value": "2 up routed",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "lead_time",
+   "value": "7 working days",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "vacuum + desiccant + humidity card",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "special_process",
+   "value": "blind/buried vias",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "test_requirement",
+   "value": "no electrical test (sample only)",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  },
+  {
+   "item": "outline_tolerance",
+   "value": "+/-0.10 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 13"
+    }
+   ]
+  },
+  {
+   "item": "solder_mask_bridge",
+   "value": ">= 5 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 14"
+    }
+   ]
+  },
+  {
+   "item": "via_fill",
+   "value": "via-in-pad filled + capped",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P04_spec.pdf",
+     "loc": "line 15"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

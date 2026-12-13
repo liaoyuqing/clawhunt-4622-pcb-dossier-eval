@@ -1,0 +1,116 @@
+{
+ "pack_id": "P16",
+ "items": [
+  {
+   "item": "surface_finish",
+   "value": "ENIG (1 u\" Au)",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "impedance",
+   "value": "single-ended 50 ohm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "panelization",
+   "value": "2 up routed",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "lead_time",
+   "value": "7 working days",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "vacuum + desiccant + humidity card",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "special_process",
+   "value": "blind/buried vias",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "test_requirement",
+   "value": "fixture test 100%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "outline_tolerance",
+   "value": "+/-0.10 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "solder_mask_bridge",
+   "value": ">= 5 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "via_fill",
+   "value": "via-in-pad filled + capped",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P16_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

@@ -1,0 +1,33 @@
+From: "Priya Raghunathan" <priya.raghunathan@ardent-systems.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: RE: [GWY-2198] drawing note is out of date - please read this first
+Date: 2026-11-18 09:12:44 +0100
+Message-ID: <gwy-2198.2.c@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+two things from our design review this morning:
+
+- base material per stack-up: Rogers 4350B
+- silk white
+- min track 5 mil
+- min space 8 mil
+- drill 0.25 mm min
+- impedance target differential 90 ohm +/-10%
+- panel 1 up (no panel)
+- lead time 10 working days
+- packaging bulk carton, 25 pcs/stack
+- process note gold finger chamfer 45 deg
+- e-test no electrical test (sample only)
+- outline +/-0.15 mm
+- mask bridge >= 4 mil
+- via tented vias
+
+
+Best regards,
+Priya Raghunathan
+Design Manager
+Ardent Systems

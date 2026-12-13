@@ -1,0 +1,18 @@
+From: "Marek Sobotka" <marek.sobotka@orchard-dynamics.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [RFE-2142] fab spec for RF front-end board
+Date: 2026-11-10 09:12:44 +0100
+Message-ID: <rfe-2142.1.d@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached RF front-end board to the spec below. Drawing is rev D.
+
+
+Best regards,
+Marek Sobotka
+Hardware Lead
+Orchard Dynamics

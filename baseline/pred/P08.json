@@ -1,0 +1,138 @@
+{
+ "pack_id": "P08",
+ "items": [
+  {
+   "item": "copper_thickness",
+   "value": "1 oz",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "surface_finish",
+   "value": "ENIG (1 u\" Au)",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "mask_color",
+   "value": "green",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "legend_color",
+   "value": "black",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_width",
+   "value": "6 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_spacing",
+   "value": "4 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "min_drill",
+   "value": "0.30 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "impedance",
+   "value": "differential 100 ohm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "panelization",
+   "value": "2 up routed",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "lead_time",
+   "value": "15 working days",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "vacuum + desiccant + humidity card",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 13"
+    }
+   ]
+  },
+  {
+   "item": "special_process",
+   "value": "blind/buried vias",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P08_spec.pdf",
+     "loc": "line 14"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

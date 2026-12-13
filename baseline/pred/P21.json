@@ -1,0 +1,116 @@
+{
+ "pack_id": "P21",
+ "items": [
+  {
+   "item": "legend_color",
+   "value": "white",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_width",
+   "value": "8 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_spacing",
+   "value": "5 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "min_drill",
+   "value": "0.25 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "impedance",
+   "value": "differential 90 ohm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "panelization",
+   "value": "2 up V-cut",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "lead_time",
+   "value": "10 working days",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "packaging",
+   "value": "bulk carton, 25 pcs/stack",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "special_process",
+   "value": "carbon ink",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "via_fill",
+   "value": "tented vias",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P21_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

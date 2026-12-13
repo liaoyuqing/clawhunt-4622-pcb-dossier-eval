@@ -1,0 +1,20 @@
+From: "Marek Sobotka" <marek.sobotka@sandpiper-avionics.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [SNS-2247] fab spec for sensor interface board
+Date: 2026-11-04 09:12:44 +0100
+Message-ID: <sns-2247.1.d@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached sensor interface board to the spec below. Drawing is rev D.
+
+- Mask colour green
+
+
+Best regards,
+Marek Sobotka
+Hardware Lead
+Sandpiper Avionics

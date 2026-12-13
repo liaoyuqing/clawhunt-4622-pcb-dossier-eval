@@ -1,0 +1,421 @@
+{
+  "pack_id": "P29",
+  "title": "Larkspur Controls - panel display driver 试产资料包",
+  "customer": "Larkspur Controls",
+  "project": "PDD-2296",
+  "rev": "C",
+  "generated_by": "tools/generate_packs.py",
+  "source_files": [
+    {
+      "file": "P29_board.PcbDoc",
+      "kind": "pcb"
+    },
+    {
+      "file": "P29_drawing.dxf",
+      "kind": "dxf"
+    },
+    {
+      "file": "P29_spec.pdf",
+      "kind": "pdf"
+    },
+    {
+      "file": "P29_sheet.png",
+      "kind": "png"
+    },
+    {
+      "file": "P29_mail_01.eml",
+      "kind": "eml1"
+    },
+    {
+      "file": "P29_mail_02.eml",
+      "kind": "eml2"
+    },
+    {
+      "file": "P29_note_handwritten.png",
+      "kind": "note"
+    }
+  ],
+  "difficulties": {
+    "D": "panelization"
+  },
+  "items": [
+    {
+      "id": "P29-01",
+      "item": "base_material",
+      "label": "板材",
+      "value": "FR-4 high Tg 170",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 1 行（y=714pt）",
+          "quote": "BASE MATERIAL: FR-4 high Tg 170",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 1 条，以 \"- \" 开头）",
+          "quote": "Laminate FR-4 high Tg 170, UL 94V-0",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-02",
+      "item": "layer_count",
+      "label": "层数",
+      "value": "8",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 2 行（y=688pt）",
+          "quote": "Layer count: 8 layers",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 2 条，以 \"- \" 开头）",
+          "quote": "Layers: 8L",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-03",
+      "item": "board_thickness",
+      "label": "板厚",
+      "value": "2.0 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 3 行（y=662pt）",
+          "quote": "Board thickness: 2.0 mm +/-10%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 3 条，以 \"- \" 开头）",
+          "quote": "Finished thickness 2.0 mm (tolerance +/-0.1 mm)",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-04",
+      "item": "copper_thickness",
+      "label": "铜厚",
+      "value": "1 oz",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 4 行（y=636pt）",
+          "quote": "Copper weight: 1 oz",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 4 条，以 \"- \" 开头）",
+          "quote": "Copper 1 oz finished",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-05",
+      "item": "surface_finish",
+      "label": "表面处理",
+      "value": "OSP",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 5 行（y=610pt）",
+          "quote": "Surface finish: OSP",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 5 条，以 \"- \" 开头）",
+          "quote": "Surface treatment OSP",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-06",
+      "item": "mask_color",
+      "label": "阻焊颜色",
+      "value": "green",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 6 行（y=584pt）",
+          "quote": "Solder mask: green",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 6 条，以 \"- \" 开头）",
+          "quote": "Solder mask colour green both sides",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-07",
+      "item": "panelization",
+      "label": "拼板方式",
+      "value": "unresolved: unresolved vs 4 up V-cut",
+      "status": "needs_review",
+      "difficulty": [
+        "D"
+      ],
+      "note": "两处说法互相矛盾且无先后次序，必须标 needs_review 交人工确认",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 7 行（y=558pt）",
+          "quote": "Panel: 2 up V-cut",
+          "role": "secondary"
+        },
+        {
+          "file": "P29_drawing.dxf",
+          "kind": "dxf",
+          "loc": "DXF ENTITIES 第 1 个 TEXT 实体（图层 NOTES，插入点 120.0,200.0）",
+          "quote": "Panelization 4 up V-cut",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-08",
+      "item": "packaging",
+      "label": "包装方式",
+      "value": "bulk carton, 25 pcs/stack",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 8 行（y=532pt）",
+          "quote": "Packaging: bulk carton, 25 pcs/stack",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 7 条，以 \"- \" 开头）",
+          "quote": "Ship in bulk carton, 25 pcs/stack",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-09",
+      "item": "special_process",
+      "label": "特殊工艺",
+      "value": "carbon ink",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 9 行（y=506pt）",
+          "quote": "Special process: carbon ink",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 8 条，以 \"- \" 开头）",
+          "quote": "Special: carbon ink",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-10",
+      "item": "test_requirement",
+      "label": "测试要求",
+      "value": "flying probe 100%",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 10 行（y=480pt）",
+          "quote": "Electrical test: flying probe 100%",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 9 条，以 \"- \" 开头）",
+          "quote": "We test with flying probe 100%",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-11",
+      "item": "outline_tolerance",
+      "label": "外形公差",
+      "value": "+/-0.15 mm",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 11 行（y=454pt）",
+          "quote": "Outline tolerance: +/-0.15 mm",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 10 条，以 \"- \" 开头）",
+          "quote": "Routing tolerance +/-0.15 mm",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-12",
+      "item": "solder_mask_bridge",
+      "label": "阻焊桥宽",
+      "value": ">= 4 mil",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 12 行（y=427pt）",
+          "quote": "Solder mask bridge: >= 4 mil",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 11 条，以 \"- \" 开头）",
+          "quote": "Web width >= 4 mil",
+          "role": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "P29-13",
+      "item": "via_fill",
+      "label": "过孔处理",
+      "value": "open vias",
+      "status": "confirmed",
+      "difficulty": [],
+      "note": "",
+      "sources": [
+        {
+          "file": "P29_spec.pdf",
+          "kind": "pdf1",
+          "loc": "PDF 第 1 页 规格表 第 13 行（y=401pt）",
+          "quote": "Via treatment: open vias",
+          "role": "authoritative"
+        },
+        {
+          "file": "P29_mail_01.eml",
+          "kind": "eml1",
+          "loc": "邮件 1 正文第 3 段（需求条目第 12 条，以 \"- \" 开头）",
+          "quote": "Vias: open vias",
+          "role": "secondary"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "item": "panelization",
+      "a": {
+        "file": "P29_spec.pdf",
+        "value": "2 up V-cut"
+      },
+      "b": {
+        "file": "P29_drawing.dxf",
+        "value": "4 up V-cut"
+      },
+      "desc": "规格书 PDF 与 CAD 图纸对同一项给出不同取值，资料里没有第三方判定谁更新"
+    }
+  ],
+  "missing_items": [],
+  "handwriting": {
+    "file": "P29_note_handwritten.png",
+    "renderer": "stroke-vector (tools/handfont.py), not a human scan",
+    "text": "PLEASE CONFIRM PANELIZATION\nWE SEE TWO DIFFERENT VALUES",
+    "seed": 1028,
+    "size_pt": 38,
+    "lines": [
+      {
+        "line": 1,
+        "text": "PLEASE CONFIRM PANELIZATION",
+        "y0": 88,
+        "y1": 137,
+        "x0": 35,
+        "x1": 947
+      },
+      {
+        "line": 2,
+        "text": "WE SEE TWO DIFFERENT VALUES",
+        "y0": 158,
+        "y1": 207,
+        "x0": 35,
+        "x1": 931
+      }
+    ],
+    "size": [
+      1042,
+      346
+    ],
+    "sha256": "6c3ae02e1c755f1fa84a308bc3862a9035a31c445369b2868e160214afd6e313"
+  },
+  "counts": {
+    "items": 13,
+    "sources": 26,
+    "confirmed": 12,
+    "needs_review": 1
+  }
+}

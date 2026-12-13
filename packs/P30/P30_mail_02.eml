@@ -1,0 +1,31 @@
+From: "Priya Raghunathan" <priya.raghunathan@verity-metrology.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: RE: [CHG-2303] drawing note is out of date - please read this first
+Date: 2026-11-12 09:12:44 +0100
+Message-ID: <chg-2303.2.c@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+two things from our design review this morning:
+
+- board thickness 1.0 mm after plating
+- copper thickness 1 oz outer / 0.5 oz inner
+- mask green
+- silk black
+- min track 4 mil
+- min space 6 mil
+- drill 0.25 mm min
+- impedance target differential 90 ohm +/-10%
+- panel 4 up V-cut
+- lead time 10 working days
+- packaging vacuum + desiccant + humidity card
+- process note castellated holes
+
+
+Best regards,
+Priya Raghunathan
+Design Manager
+Verity Metrology

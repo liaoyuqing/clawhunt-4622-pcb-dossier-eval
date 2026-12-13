@@ -1,0 +1,138 @@
+{
+ "pack_id": "P18",
+ "items": [
+  {
+   "item": "base_material",
+   "value": "aluminum 1.0 W/mK",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 3"
+    }
+   ]
+  },
+  {
+   "item": "layer_count",
+   "value": "2 layers",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 4"
+    }
+   ]
+  },
+  {
+   "item": "board_thickness",
+   "value": "1.0 mm +/-10%",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 5"
+    }
+   ]
+  },
+  {
+   "item": "copper_thickness",
+   "value": "1 oz outer / 0.5 oz inner",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 6"
+    }
+   ]
+  },
+  {
+   "item": "surface_finish",
+   "value": "immersion tin",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 7"
+    }
+   ]
+  },
+  {
+   "item": "mask_color",
+   "value": "green",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 8"
+    }
+   ]
+  },
+  {
+   "item": "legend_color",
+   "value": "black",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 9"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_width",
+   "value": "4 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 10"
+    }
+   ]
+  },
+  {
+   "item": "min_trace_spacing",
+   "value": "6 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 11"
+    }
+   ]
+  },
+  {
+   "item": "outline_tolerance",
+   "value": "+/-0.10 mm",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 12"
+    }
+   ]
+  },
+  {
+   "item": "solder_mask_bridge",
+   "value": ">= 5 mil",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 13"
+    }
+   ]
+  },
+  {
+   "item": "via_fill",
+   "value": "tented vias",
+   "status": "confirmed",
+   "sources": [
+    {
+     "file": "P18_spec.pdf",
+     "loc": "line 14"
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

@@ -1,0 +1,31 @@
+From: "Tomas Reiner" <tomas.reiner@larkspur-controls.example>
+To: CAM Team <cam@boardline-fab.example>
+Subject: [PDD-2296] fab spec for panel display driver
+Date: 2026-11-11 09:12:44 +0100
+Message-ID: <pdd-2296.1.c@mail.halcyon-instruments.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+please build the attached panel display driver to the spec below. Drawing is rev C.
+
+- Laminate FR-4 high Tg 170, UL 94V-0
+- Layers: 8L
+- Finished thickness 2.0 mm (tolerance +/-0.1 mm)
+- Copper 1 oz finished
+- Surface treatment OSP
+- Solder mask colour green both sides
+- Ship in bulk carton, 25 pcs/stack
+- Special: carbon ink
+- We test with flying probe 100%
+- Routing tolerance +/-0.15 mm
+- Web width >= 4 mil
+- Vias: open vias
+
+
+Best regards,
+Tomas Reiner
+Supplier Quality
+Larkspur Controls
